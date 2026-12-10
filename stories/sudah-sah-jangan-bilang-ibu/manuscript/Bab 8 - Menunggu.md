@@ -54,17 +54,17 @@ Aku mendekat dan meletakkan tas di kursi kosong. “Tadi jalanan belum terlalu r
 
 “Belum jam orang pulang kantor.”
 
-Ayah tersenyum kecil. Aku duduk di sampingnya, lalu memperhatikan tas yang dibawa. Tidak besar, jauh lebih ringkas daripada tas yang kulihat saat berkunjung beberapa hari lalu.
+Ayah tersenyum kecil. Aku duduk di sampingnya. Ayah beberapa kali merapikan ujung lengan baju, lalu meletakkan kedua tangan di atas paha.
 
-“Barangnya sudah lengkap?”
+“Gugup, Yah?”
 
-“Sepertinya.”
+Ayah terdiam sebentar sebelum tersenyum tipis. “Sedikit.”
 
-“Sepertinya?”
+“Wajar.”
 
-“Ayah sudah periksa dua kali.”
+“Kalau kamu?”
 
-“Kalau begitu, harusnya lengkap.”
+Aku menggeleng, meski telapak tanganku terasa dingin. “Sama.”
 
 Ayah mengangguk. Kami diam sebentar. Di sekitar kami, beberapa orang berbicara pelan. Ada yang sibuk melihat ponsel, ada yang berjalan menghampiri petugas, ada juga yang duduk sambil memegang map. Tidak ada yang benar-benar memperhatikan orang lain.
 

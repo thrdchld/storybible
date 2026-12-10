@@ -4,11 +4,11 @@ Rabu sore, aku baru saja mematikan komputer ketika pesan dari Ibu masuk.
 
 **Pulang jam berapa?**
 
-Aku melihat jam di sudut layar. Beberapa pekerjaan masih bisa kuselesaikan besok. Aku mengetik balasan sambil memasukkan charger ke tas.
+Aku melihat jam di sudut layar. Beberapa pekerjaan masih bisa kuselesaikan setelah dari rumah sakit besok. Aku mengetik balasan sambil memasukkan charger ke tas.
 
 **Sebentar lagi. Kenapa, Ma?**
 
-**Nggak apa-apa. Kalau sudah dekat, kabari.**
+**Hati-hati di jalan.**
 
 Aku sempat menunggu pesan berikutnya, tetapi tidak ada. Biasanya kalau Ibu bilang tidak apa-apa, tetap ada sesuatu yang ingin disampaikan. Hanya saja, aku tidak pernah tahu apakah sesuatu itu penting atau sekadar perlu dibicarakan langsung.
 
