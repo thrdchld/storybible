@@ -48,6 +48,15 @@ File ini menjadi tempat mencatat koreksi, larangan pengulangan, dan preferensi r
 - File naskah di GitHub hanya berisi isi bab.
 - Prompt Estafet bab berikutnya ditampilkan di chat, tidak disimpan di bawah naskah.
 
+### CR-006 — Pertahankan dialog keseharian yang menghidupkan hubungan
+**Status:** Berlaku terus
+
+- Jangan menghapus dialog hanya karena singkat, tidak menambah informasi baru, atau tidak menggerakkan plot.
+- Percakapan kecil dapat menunjukkan kedekatan, kebiasaan, perhatian, humor, suasana, dan kenyamanan antartokoh.
+- Pertahankan interaksi yang terdengar alami dan membuat tokoh terasa hidup. Jangan menggantinya dengan narasi hanya demi mempersingkat bab.
+- Hapus atau ubah dialog hanya jika tidak alami, mengulang tanpa fungsi, bertentangan dengan konteks, atau mengganggu alur.
+- Saat mengaudit dialog, nilai juga dampak emosionalnya terhadap hubungan antartokoh, bukan hanya fungsi informasinya.
+
 ## Riwayat penerapan
 
 ### Revisi Bab 6

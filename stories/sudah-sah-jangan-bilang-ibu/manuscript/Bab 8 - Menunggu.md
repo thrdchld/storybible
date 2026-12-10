@@ -72,9 +72,17 @@ Aku mengeluarkan botol minum dari tas, lalu meletakkannya di dekat Ayah.
 
 “Bawa minum?”
 
-“Dari rumah.”
+“Dari rumah. Ibu tadi kasih botol yang lebih besar.”
 
-Ayah melihat botol itu, lalu kembali menatap ke arah pintu. Aku tidak bertanya apa-apa lagi. Kami duduk bersebelahan, sesekali melihat petugas yang keluar masuk.
+“Bekalnya juga?”
+
+“Iya. Kalau dituruti, mungkin semua isi kulkas dibawakan.”
+
+Ayah tersenyum kecil. “Biar kamu nggak kelaparan.”
+
+Aku ikut tersenyum. “Makanya aku bawa tas yang agak besar.”
+
+Kami kembali duduk bersebelahan. Sesekali pandangan kami beralih ke petugas yang keluar masuk.
 
 Seorang petugas datang memanggil nama Ayah. Ayah berdiri perlahan. Aku ikut berdiri dan mengambil tas kecilnya.
 

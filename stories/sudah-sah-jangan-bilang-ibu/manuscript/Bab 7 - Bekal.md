@@ -112,7 +112,7 @@ Ibu menghentikan tangannya sebentar. “Sepagi itu?”
 
 “Iya. Aku sudah janji datang dari pagi.”
 
-Ibu mengangguk. “Ya sudah. Bawa bekal ini. Jangan sampai kamu sibuk menemani Ayah sampai lupa makan.”
+Ibu mengangguk. “Ya sudah. Bawa bekal ini. Mama masak agak banyak tadi.”
 
 Aku tersenyum kecil. “Iya, Ma.”
 
@@ -120,11 +120,25 @@ Ibu menunjuk wadah itu. “Masukkan kulkas dulu. Besok pagi panaskan, baru dibaw
 
 Aku membuka kulkas dan meletakkan wadah itu di rak tengah.
 
-Ibu kembali mencuci piring. “Jangan lupa dimakan, ya.”
+“Jangan lupa dipanaskan, ya,” kata Ibu.
 
 “Iya, Ma.”
 
-Aku menutup pintu kulkas. Ibu melanjutkan pekerjaannya, sementara aku membilas lap yang kupakai.
+Ibu kembali mencuci piring, seolah urusan itu selesai begitu saja.
+
+“Ma,” panggilku.
+
+“Hm?”
+
+“Makasih.”
+
+Ibu menoleh sebentar. “Enggak usah makasih segala. Yang penting jangan lupa dimakan.”
+
+Aku tertawa kecil. “Iya, Ma.”
+
+“Ya sudah. Besok jangan sampai bekalnya ketinggalan.”
+
+Aku menutup pintu kulkas. Dari belakang, suara air keran kembali terdengar. Ibu tidak bertanya lebih jauh soal operasi itu. Dia hanya menyiapkan satu porsi makanan karena tahu aku akan berangkat pagi dan mungkin tidak sempat mencari makan di rumah sakit.
 
 Malam itu, sebelum masuk kamar, aku memeriksa alarm di ponsel. Jamnya sudah terpasang. Aku juga memastikan baterai ponsel cukup untuk besok, lalu meletakkannya di meja samping tempat tidur.
 
