@@ -10,9 +10,9 @@ Aku melihat jam di sudut layar. Beberapa pekerjaan masih bisa kuselesaikan besok
 
 **Nggak apa-apa. Kalau sudah dekat, kabari.**
 
-Aku sempat menunggu pesan berikutnya, tetapi tidak ada.
+Aku sempat menunggu pesan berikutnya, tetapi tidak ada. Biasanya kalau Ibu bilang tidak apa-apa, tetap ada sesuatu yang ingin disampaikan. Hanya saja, aku tidak pernah tahu apakah sesuatu itu penting atau sekadar perlu dibicarakan langsung.
 
-Menjelang jam pulang, ponselku kembali berbunyi. Kali ini pesan dari Ayah.
+Sebelum beranjak dari meja, ponselku kembali berbunyi. Kali ini pesan dari Ayah.
 
 **Rumah sakit baru mengabari. Besok Ayah diminta sudah datang pukul enam. Kamu masuk lewat lobi utama, lalu ke ruang tunggu dekat area persiapan operasi. Ayah tunggu di sana.**
 
@@ -20,7 +20,7 @@ Aku membaca pesan itu dua kali sebelum membalas.
 
 **Oke, Yah. Aku langsung ke sana.**
 
-**Hati-hati di jalan.** Biasanya kalau Ibu bilang tidak apa-apa, tetap ada sesuatu yang ingin disampaikan. Hanya saja, aku tidak pernah tahu apakah sesuatu itu penting atau sekadar perlu dibicarakan langsung.
+**Hati-hati di jalan.**
 
 Di perjalanan pulang, aku mampir membeli air minum. Jalanan cukup padat, jadi aku tiba di rumah ketika langit sudah mulai gelap.
 
