@@ -156,15 +156,29 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 - Bu Wati mengaku uang seserahan berasal dari tabungan arisan. Arga memilih percaya karena takut bertanya.
 - Sebelum pengakuan, Arga tinggal bersama Bu Wati.
 
-## E. Protokol Prompt Estafet
+## E. Protokol Penulisan dan Prompt Estafet
 
-Setiap kali selesai menulis satu bab, AI wajib melampirkan Prompt Estafet di bawah naskah, tanpa perlu diminta. Prompt Estafet tidak dihitung dalam jumlah kata bab dan tidak ikut ditayangkan.
+### Pemeriksaan sebelum menulis
 
-Isinya selalu berurutan seperti ini:
+- Sebelum menulis bab baru atau merevisi bab lama, baca catatan revisi penulis di `Naskah/Catatan Revisi Penulis.md`.
+- Baca bab-bab terdahulu yang relevan dari repo. Untuk bab baru, periksa seluruh bab yang sudah ada agar tidak mengulang adegan, dialog, narasi, detail, atau fungsi emosional.
+- Periksa akhir bab sebelumnya untuk memastikan kesinambungan waktu, balasan pesan, janji, tindakan, benda, dan batas pengetahuan tokoh.
+- Masukkan catatan revisi yang relevan ke Prompt Estafet sebagai daftar pemeriksaan wajib sebelum penulisan.
+
+### Aturan Prompt Estafet
+
+Setelah satu bab selesai, Prompt Estafet untuk bab berikutnya wajib ditampilkan di chat, bukan disimpan di dalam file naskah.
+
+Isinya selalu berurutan:
 
 1. **Kronologi kumulatif:** ringkasan kejadian dari Bab 1 sampai bab terkini, lengkap dengan penanda hari (H, H+1, dan seterusnya).
 2. **Benih cerita:** benih yang sudah muncul, di bab berapa, dan mana yang belum dibayar.
 3. **Batas pengetahuan POV:** apa yang sudah diketahui, diduga, dan belum diketahui Tika.
-4. **Target bab berikutnya:** tujuan adegan, konflik, titik akhir bab, dan rahasia yang belum boleh bocor.
+4. **Catatan revisi wajib:** catatan aktif dari `Naskah/Catatan Revisi Penulis.md` yang relevan untuk bab berikutnya.
+5. **Target bab berikutnya:** tujuan adegan, konflik, titik akhir bab, dan rahasia yang belum boleh bocor.
 
-Saat pindah sesi chat, tempelkan Story Bible ini beserta Prompt Estafet terakhir di pesan pertama.
+### Penyimpanan naskah
+
+- File bab di repo hanya berisi naskah bab, tanpa Prompt Estafet.
+- Prompt Estafet disampaikan terpisah di chat agar penulis dapat memeriksa dan menggunakannya.
+- Saat pindah sesi chat, gunakan Story Bible, catatan revisi penulis, dan Prompt Estafet terakhir.
