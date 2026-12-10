@@ -120,9 +120,9 @@ Ibu kembali mencuci piring, seolah urusan itu selesai begitu saja.
 
 “Makasih.”
 
-Ibu menoleh sebentar. “Makan yang benar saja susah sekali disuruh terima kasih.”
+Ibu menoleh sebentar. “Enggak usah makasih segala. Yang penting jangan lupa dimakan.”
 
-Aku tertawa kecil. “Kan aku sudah bilang makasih.”
+Aku tertawa kecil. “Iya, Ma.”
 
 “Ya sudah. Besok jangan sampai bekalnya ketinggalan.”
 
