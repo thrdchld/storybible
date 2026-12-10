@@ -4,23 +4,23 @@ Rabu sore, aku baru saja mematikan komputer ketika pesan dari Ibu masuk.
 
 **Pulang jam berapa?**
 
-Aku melihat jam di sudut layar. Beberapa pekerjaan masih bisa kuselesaikan setelah dari rumah sakit besok. Aku mengetik balasan sambil memasukkan charger ke tas.
+Aku melirik jam di sudut layar. Tidak ada lagi pekerjaan mendesak yang harus kuselesaikan hari ini. Sisanya bisa kulanjutkan setelah kembali dari rumah sakit besok. Aku memasukkan charger ke tas sebelum membalas.
 
-**Sebentar lagi. Kenapa, Ma?**
+**Sebentar lagi. Aku baru mau pulang.**
+
+Balasan Ibu datang tidak lama kemudian.
 
 **Hati-hati di jalan.**
 
-Aku sempat menunggu pesan berikutnya, tetapi tidak ada. Biasanya kalau Ibu bilang tidak apa-apa, tetap ada sesuatu yang ingin disampaikan. Hanya saja, aku tidak pernah tahu apakah sesuatu itu penting atau sekadar perlu dibicarakan langsung.
-
-Sebelum beranjak dari meja, ponselku kembali berbunyi. Kali ini pesan dari Ayah.
+Aku memasukkan ponsel ke tas. Sebelum beranjak dari meja, pesan lain masuk. Kali ini dari Ayah.
 
 **Rumah sakit baru mengabari. Besok Ayah diminta sudah datang pukul enam. Kamu masuk lewat lobi utama, lalu ke ruang tunggu dekat area persiapan operasi. Ayah tunggu di sana.**
 
-Aku membaca pesan itu dua kali sebelum membalas.
+Aku membaca pesan itu dua kali, lalu membalas.
 
-**Oke, Yah. Aku langsung ke sana.**
+**Oke, Yah. Besok aku langsung ke sana.**
 
-**Hati-hati di jalan.**
+Setelah itu, aku menyimpan ponsel dan beranjak dari meja.
 
 Di perjalanan pulang, aku mampir membeli air minum. Jalanan cukup padat, jadi aku tiba di rumah ketika langit sudah mulai gelap.
 
