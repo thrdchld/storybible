@@ -100,6 +100,14 @@ Aku menoleh. “Apa?”
 
 “Isinya nasi sama ayam. Besok kamu berangkat pagi, kan?”
 
+“Iya. Aku mau ke rumah sakit dulu, Ma. Operasi Ayah jadi besok. Aku sudah janji datang pagi.”
+
+Ibu menghentikan tangannya sebentar. “Oh, besok operasinya?”
+
+“Iya.”
+
+Ibu mengangguk kecil. “Ya sudah. Kamu temani Ayah dulu. Tapi jangan sampai kamu sendiri lupa makan.”
+
 Aku mengangguk. “Iya. Tapi di rumah sakit bisa beli.”
 
 “Bisa, kalau sempat. Kalau nggak sempat, nanti kamu malah nggak makan.”
