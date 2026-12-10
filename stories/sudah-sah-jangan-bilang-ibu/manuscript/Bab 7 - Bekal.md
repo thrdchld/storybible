@@ -16,7 +16,7 @@ Di perjalanan pulang, aku mampir membeli air minum. Jalanan cukup padat, jadi ak
 
 Ibu sedang duduk di meja makan. Di depannya ada beberapa lembar kertas dan ponsel. Bukan daftar pesanan katering seperti yang biasa kulihat. Kali ini, layar ponselnya menampilkan beberapa foto pakaian.
 
-“Kamu sudah pulang?”
+“Dah pulang kamu?”
 
 “Sudah. Lagi lihat apa, Ma?”
 
@@ -104,17 +104,15 @@ Aku mengangguk. “Iya. Tapi di rumah sakit bisa beli.”
 
 “Bisa, kalau sempat. Kalau nggak sempat, nanti kamu malah nggak makan.”
 
-Ibu mengangkat wadah itu dan memasukkannya ke kantong kain. Tidak ada lauk berlebihan atau bekal untuk satu keluarga. Hanya satu porsi, cukup untukku.
+Ibu menunjuk wadah itu. “Masukkan kulkas dulu. Besok pagi panaskan, baru dibawa.”
 
-“Ini nggak usah dibawa kalau merepotkan,” kataku.
+Aku membuka kulkas dan meletakkan wadah itu di rak tengah.
 
-“Memangnya berat?”
+“Jangan lupa dipanaskan, ya,” kata Ibu.
 
-“Bukan begitu.”
+“Iya, Ma.”
 
-“Sudah. Simpan di kulkas dulu. Besok tinggal ambil.”
-
-Aku membuka kulkas dan meletakkannya di rak tengah. Ibu kembali mencuci piring, seolah urusan itu selesai begitu saja.
+Ibu kembali mencuci piring, seolah urusan itu selesai begitu saja.
 
 “Ma,” panggilku.
 
@@ -126,7 +124,7 @@ Ibu menoleh sebentar. “Makan yang benar saja susah sekali disuruh terima kasih
 
 Aku tertawa kecil. “Kan aku sudah bilang makasih.”
 
-“Ya sudah. Jangan lupa ambil besok.”
+“Ya sudah. Besok jangan sampai bekalnya ketinggalan.”
 
 Aku menutup pintu kulkas. Dari belakang, suara air keran kembali terdengar. Tidak ada pembicaraan tentang Ayah, tidak ada pertanyaan apakah aku sudah menyiapkan semuanya, dan tidak ada nasihat panjang. Ibu hanya membuat satu porsi makanan karena tahu aku akan berangkat pagi.
 
