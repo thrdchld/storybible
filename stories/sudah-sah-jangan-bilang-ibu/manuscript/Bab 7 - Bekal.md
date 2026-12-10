@@ -94,11 +94,7 @@ Setelah makan malam, aku membantu membawa piring ke dapur. Ibu mencuci beberapa 
 
 “Itu buat siapa?” tanyaku.
 
-“Buat kamu besok.”
-
-Aku menoleh. “Apa?”
-
-“Isinya nasi sama ayam. Besok kamu berangkat pagi, kan?”
+“Buat kamu besok. Besok berangkat pagi, kan?”
 
 “Iya. Aku mau ke rumah sakit dulu, Ma. Operasi Ayah jadi besok. Aku sudah janji datang pagi.”
 
