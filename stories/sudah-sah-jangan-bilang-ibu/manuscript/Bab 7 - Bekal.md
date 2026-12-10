@@ -94,19 +94,17 @@ Setelah makan malam, aku membantu membawa piring ke dapur. Ibu mencuci beberapa 
 
 “Itu buat siapa?” tanyaku.
 
-“Buat kamu besok. Besok berangkat pagi, kan?”
+“Buat kamu. Mama siapkan untuk besok.”
 
-“Iya. Aku mau ke rumah sakit dulu, Ma. Operasi Ayah jadi besok. Aku sudah janji datang pagi.”
+Aku mengangguk. “Ma, besok aku mau berangkat lebih pagi. Operasi Ayah jadi besok, jadi aku harus sudah sampai rumah sakit sebelum persiapannya dimulai.”
 
-Ibu menghentikan tangannya sebentar. “Oh, besok operasinya?”
+Ibu menghentikan tangannya sebentar. “Sepagi itu?”
 
-“Iya.”
+“Iya. Aku sudah janji datang dari pagi.”
 
-Ibu mengangguk kecil. “Ya sudah. Kamu temani Ayah dulu. Tapi jangan sampai kamu sendiri lupa makan.”
+Ibu mengangguk. “Ya sudah. Bawa bekal ini. Jangan sampai kamu sibuk menemani Ayah sampai lupa makan.”
 
-Aku mengangguk. “Iya. Tapi di rumah sakit bisa beli.”
-
-“Bisa, kalau sempat. Kalau nggak sempat, nanti kamu malah nggak makan.”
+Aku tersenyum kecil. “Iya, Ma.”
 
 Ibu menunjuk wadah itu. “Masukkan kulkas dulu. Besok pagi panaskan, baru dibawa.”
 
@@ -130,7 +128,7 @@ Aku tertawa kecil. “Iya, Ma.”
 
 “Ya sudah. Besok jangan sampai bekalnya ketinggalan.”
 
-Aku menutup pintu kulkas. Dari belakang, suara air keran kembali terdengar. Tidak ada pembicaraan tentang Ayah, tidak ada pertanyaan apakah aku sudah menyiapkan semuanya, dan tidak ada nasihat panjang. Ibu hanya membuat satu porsi makanan karena tahu aku akan berangkat pagi.
+Aku menutup pintu kulkas. Dari belakang, suara air keran kembali terdengar. Ibu tidak bertanya lebih jauh soal operasi itu. Dia hanya menyiapkan satu porsi makanan karena tahu aku akan berangkat pagi dan mungkin tidak sempat mencari makan di rumah sakit.
 
 Malam itu, sebelum masuk kamar, aku memeriksa alarm di ponsel. Jamnya sudah terpasang. Aku juga memastikan baterai ponsel cukup untuk besok, lalu meletakkannya di meja samping tempat tidur.
 
