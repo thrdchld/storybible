@@ -40,7 +40,9 @@ Aku berpamitan dan keluar rumah. Udara pagi masih terasa dingin, tetapi jalan ut
 
 ***
 
-Ayah sudah berada di ruang tunggu ketika aku tiba. Dia duduk dengan pakaian yang disiapkan rumah sakit, sementara tas kecilnya diletakkan di kursi sebelah. Rambutnya disisir rapi. Wajahnya terlihat lebih segar daripada yang kubayangkan, meski tangannya sesekali merapikan ujung lengan baju.
+Aku masuk melalui lobi utama, lalu mengikuti petunjuk menuju area persiapan operasi. Sesuai pesan Ayah semalam, ruang tunggunya berada tidak jauh dari sana.
+
+Ayah sudah menungguku di ruang tunggu itu. Dia duduk dengan pakaian yang disiapkan rumah sakit, sementara tas kecilnya diletakkan di kursi sebelah. Rambutnya disisir rapi. Wajahnya terlihat lebih segar daripada yang kubayangkan, meski tangannya sesekali merapikan ujung lengan baju.
 
 “Yah.”
 
