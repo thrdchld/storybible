@@ -160,7 +160,7 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 
 ### Pemeriksaan sebelum menulis
 
-- Sebelum menulis bab baru atau merevisi bab lama, baca catatan revisi penulis di `Naskah/Catatan Revisi Penulis.md`.
+- Sebelum menulis bab baru atau merevisi bab lama, baca catatan revisi penulis di `revision-notes.md`.
 - Baca bab-bab terdahulu yang relevan dari repo. Untuk bab baru, periksa seluruh bab yang sudah ada agar tidak mengulang adegan, dialog, narasi, detail, atau fungsi emosional.
 - Periksa akhir bab sebelumnya untuk memastikan kesinambungan waktu, balasan pesan, janji, tindakan, benda, dan batas pengetahuan tokoh.
 - Masukkan catatan revisi yang relevan ke Prompt Estafet sebagai daftar pemeriksaan wajib sebelum penulisan.
@@ -174,7 +174,7 @@ Isinya selalu berurutan:
 1. **Kronologi kumulatif:** ringkasan kejadian dari Bab 1 sampai bab terkini, lengkap dengan penanda hari (H, H+1, dan seterusnya).
 2. **Benih cerita:** benih yang sudah muncul, di bab berapa, dan mana yang belum dibayar.
 3. **Batas pengetahuan POV:** apa yang sudah diketahui, diduga, dan belum diketahui Tika.
-4. **Catatan revisi wajib:** catatan aktif dari `Naskah/Catatan Revisi Penulis.md` yang relevan untuk bab berikutnya.
+4. **Catatan revisi wajib:** catatan aktif dari `revision-notes.md` yang relevan untuk bab berikutnya.
 5. **Target bab berikutnya:** tujuan adegan, konflik, titik akhir bab, dan rahasia yang belum boleh bocor.
 
 ### Penyimpanan naskah
