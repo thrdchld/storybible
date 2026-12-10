@@ -7,9 +7,10 @@ Dokumen ini berlaku untuk seluruh judul di repo.
 1. Baca instruksi ini.
 2. Baca `README.md` pada folder judul yang sedang dikerjakan.
 3. Baca Story Bible dan dokumen proyek yang relevan.
-4. Baca catatan revisi khusus judul tersebut.
-5. Baca bab-bab terdahulu yang relevan sebelum menulis atau merevisi naskah.
+4. Baca seluruh catatan revisi yang masih berlaku.
+5. Baca bab-bab terdahulu yang relevan. Untuk kesinambungan, jangan hanya mengandalkan ringkasan atau ingatan.
 6. Gunakan Prompt Estafet terbaru yang diberikan penulis di chat. Prompt Estafet tidak disimpan di repo kecuali penulis meminta secara eksplisit.
+7. Jika ada fakta yang belum jelas dan berpengaruh pada alur, tanyakan satu hal paling penting kepada penulis. Jangan menutup kekosongan dengan karangan.
 
 ## Pemisahan antarjudul
 
@@ -25,6 +26,19 @@ Dokumen ini berlaku untuk seluruh judul di repo.
 - Jangan menganggap draf sebagai kanon final sebelum disetujui penulis.
 - Jangan mengarang fakta yang tidak didukung Story Bible atau keputusan penulis.
 - Pertahankan format publikasi yang ditentukan masing-masing proyek.
+- Jangan menghapus dialog keseharian hanya karena tidak menambah informasi atau tidak menggerakkan plot. Nilai fungsi relasi, karakter, suasana, dan ritmenya.
+- Jangan mengubah bagian yang sudah bekerja hanya demi membuatnya berbeda. Setiap perubahan harus punya alasan yang jelas.
+
+## Standar bahasa Indonesia
+
+Gunakan prinsip bahasa Indonesia yang benar sekaligus sesuai konteks: ragam, diksi, sapaan, dan tingkat formalitas harus cocok dengan tokoh, hubungan, situasi, serta medium.
+
+- Gunakan `bahasa-skills` sebagai rujukan prinsip anti-AI-slop, ketepatan diksi, ragam, dan kaidah bahasa Indonesia: https://github.com/alvinindra/bahasa-skills
+- Terapkan secara selektif untuk fiksi. Aturan tulisan resmi, marketing, SEO, atau akademik tidak otomatis cocok untuk dialog dan narasi novel.
+- Dialog harus terdengar seperti percakapan manusia dalam situasi tersebut. Jangan memaksakan bahasa baku, slang, atau daftar kata terlarang secara mekanis.
+- Hindari frasa generik, kalimat payung, pengulangan gagasan, penjelasan yang tidak perlu, dan pola kalimat yang terasa seperti keluaran mesin.
+- Baca dialog dan narasi dengan membayangkan tokoh benar-benar mengucapkannya. Jika terdengar janggal, cari bentuk yang lebih wajar tanpa mengorbankan makna.
+- Pemeriksaan otomatis, jika digunakan, hanya alat penanda. Periksa konteks sebelum menerima atau menolak temuannya. Kelolosan alat bukan bukti bahwa tulisan sudah baik.
 
 ## Penyimpanan
 
