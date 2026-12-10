@@ -24,11 +24,11 @@ Ayah tidak langsung menjawab. Di seberang terdengar suara televisi, lalu bunyi s
 
 Aku menggeser kursi sedikit menjauh dari meja Rani. “Bisa. Memangnya diminta datang jam berapa?”
 
-“Petugas bilang keluarga sebaiknya sudah ada sebelum persiapan dimulai. Ayah belum tahu pastinya, nanti ada informasi lagi.”
+“Petugas bilang keluarga sebaiknya sudah ada sebelum persiapan dimulai. Ayah belum tahu pastinya, nanti ada kabar lagi.”
 
-“Kalau begitu, kabari aku begitu dapat jamnya.”
+“Kalau begitu, kabari aku begitu sudah tahu jamnya.”
 
-“Iya. Tapi kalau kamu ada pekerjaan, tidak usah sampai merepotkan kantor.”
+“Iya. Tapi kalau kamu ada pekerjaan, jangan sampai merepotkan kantor.”
 
 “Aku bisa atur, Yah.”
 
@@ -50,7 +50,7 @@ Nada suaranya tetap tenang. Aku bisa membayangkan Ayah sedang mencari kalimat ya
 
 “Iya. Terima kasih, Tik.”
 
-Setelah telepon ditutup, aku tetap memegang ponsel beberapa detik. Bukan karena ada hal lain yang ingin kusampaikan. Hanya saja, percakapan sesingkat itu membuat hari Kamis terasa lebih dekat daripada yang kubayangkan.
+Setelah telepon ditutup, aku masih memegang ponsel beberapa detik. Bukan karena ada hal lain yang ingin kusampaikan. Hanya saja, percakapan sesingkat itu membuat hari Kamis terasa lebih dekat daripada yang kubayangkan.
 
 Rani datang membawa map dan berhenti di samping mejaku.
 
@@ -60,13 +60,13 @@ Rani datang membawa map dan berhenti di samping mejaku.
 
 Rani meletakkan map di mejaku. “Ada apa?”
 
-“Aku perlu ke rumah sakit hari Kamis pagi. Mau minta izin setengah hari, mungkin lebih, tergantung jadwal.”
+“Aku perlu ke rumah sakit hari Kamis pagi. Mau izin setengah hari, mungkin lebih, tergantung jadwal.”
 
-“Oh.” Rani menarik kursi kosong. “Ada yang harus aku bantu?”
+“Oh.” Rani menarik kursi kosong. “Ada yang bisa aku bantu?”
 
 “Belum tahu. Aku cek dulu jadwal kantor.”
 
-Aku membuka kalender tim. Kamis pagi ada rapat evaluasi mingguan, sementara satu pekerjaan klien masih menunggu konfirmasi. Aku membaca daftar itu sekali lagi, memastikan tidak ada jadwal yang hanya tercatat di pesan pribadi.
+Aku membuka kalender tim. Kamis pagi ada rapat evaluasi mingguan, sementara satu pekerjaan klien masih menunggu konfirmasi. Aku membaca daftar itu sekali lagi, memastikan tidak ada jadwal yang cuma tercatat di pesan pribadi.
 
 Rapat bisa diikuti dari jarak jauh kalau memang diperlukan. Untuk pekerjaan klien, Rani sudah memegang sebagian besar berkasnya karena kami membagi tugas sejak awal minggu.
 
@@ -74,7 +74,7 @@ Rapat bisa diikuti dari jarak jauh kalau memang diperlukan. Untuk pekerjaan klie
 
 Rani melihat kalendernya. “Bisa. Tapi bukannya kamu yang biasanya bawa laporan?”
 
-“Aku kirim bahan sebelum berangkat. Kalau ada yang perlu dijelaskan, kamu bisa mulai dulu.”
+“Aku kirim bahannya sebelum berangkat. Kalau ada yang perlu dijelaskan, kamu bisa mulai dulu.”
 
 “Bisa. Nanti aku bilang ke Mbak Vero?”
 
@@ -84,7 +84,7 @@ Aku membawa catatan jadwal ke ruangan Mbak Vero setelah menyelesaikan satu surel
 
 “Kenapa, Tik?”
 
-“Aku mau minta penyesuaian jadwal hari Kamis. Ayah ada keperluan di rumah sakit, dan aku perlu mendampingi dari pagi.”
+“Aku mau atur ulang jadwal hari Kamis. Ayah ada urusan di rumah sakit, dan aku perlu menemani dari pagi.”
 
 Mbak Vero menutup proposalnya. “Operasinya jadi Kamis?”
 
@@ -92,19 +92,19 @@ Mbak Vero menutup proposalnya. “Operasinya jadi Kamis?”
 
 “Sudah tahu harus datang jam berapa?”
 
-“Belum. Rumah sakit akan mengabari lagi. Aku mau memastikan dari sekarang supaya pekerjaan kantor tetap tertangani.”
+“Belum. Rumah sakit akan mengabari lagi. Aku mau atur dari sekarang supaya pekerjaan kantor tetap jalan.”
 
-Aku menjelaskan soal rapat evaluasi dan berkas klien yang sedang menunggu konfirmasi. Mbak Vero memeriksa kalender di komputernya, lalu meminta aku mengirim bahan rapat lebih awal. Rani bisa membantu memimpin pembahasan awal jika rapat tetap berlangsung.
+Aku menjelaskan soal rapat evaluasi dan berkas klien yang masih menunggu konfirmasi. Mbak Vero memeriksa kalender di komputernya, lalu meminta aku mengirim bahan rapat lebih awal. Rani bisa membantu membuka rapat kalau jadwalnya tetap seperti semula.
 
-“Kalau ternyata kamu harus tinggal lebih lama, kabari saja,” katanya. “Jangan menjanjikan bisa kembali sebelum tahu kondisinya.”
+“Kalau ternyata kamu harus tinggal lebih lama, kabari saja,” katanya. “Jangan janji bisa kembali sebelum tahu kondisinya.”
 
 “Iya, Mbak. Terima kasih.”
 
 “Pekerjaanmu yang lain pastikan ada yang pegang. Jangan semuanya kamu bawa sendiri.”
 
-Aku mengangguk. Kalimat itu seharusnya sederhana, tetapi aku langsung teringat ucapan Ayah saat kami membicarakan pekerjaan beberapa hari lalu. Rupanya dua orang bisa menyampaikan hal yang hampir sama tanpa saling mengenal isi kepala masing-masing.
+Aku mengangguk. Kalimat itu seharusnya sederhana, tetapi aku langsung teringat ucapan Ayah saat kami membicarakan pekerjaan beberapa hari lalu. Rupanya dua orang bisa menyampaikan hal yang hampir sama tanpa saling tahu isi kepala masing-masing.
 
-Menjelang makan siang, aku mengirim pesan kepada Rani berisi pembagian tugas sementara. Dia membalas dengan daftar singkat hal-hal yang perlu kuserahkan. Tidak ada yang rumit. Hanya beberapa berkas, satu laporan, dan catatan untuk klien.
+Menjelang makan siang, aku mengirim pembagian tugas sementara ke Rani. Dia membalas dengan daftar singkat hal-hal yang perlu kuserahkan. Tidak ada yang rumit. Hanya beberapa berkas, satu laporan, dan catatan untuk klien.
 
 Aku lalu mengirim pesan kepada Ayah.
 

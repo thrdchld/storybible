@@ -14,7 +14,7 @@ Balasan Ibu datang tidak lama kemudian.
 
 Aku memasukkan ponsel ke tas. Sebelum beranjak dari meja, pesan lain masuk. Kali ini dari Ayah.
 
-**Rumah sakit baru mengabari. Besok Ayah diminta sudah datang pukul enam. Kamu masuk lewat lobi utama, lalu ke ruang tunggu dekat area persiapan operasi. Ayah tunggu di sana.**
+**Rumah sakit baru mengabari. Besok Ayah diminta sudah datang jam enam. Kamu masuk lewat lobi utama, lalu ke ruang tunggu dekat area persiapan operasi. Ayah tunggu di sana.**
 
 Aku membaca pesan itu dua kali, lalu membalas.
 

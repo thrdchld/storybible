@@ -2,7 +2,7 @@
 
 Alarm berbunyi sebelum matahari benar-benar naik. Aku bangun, mematikan alarm, lalu duduk sebentar di tepi kasur untuk mengumpulkan nyawa.
 
-Ponselku menunjukkan pukul lima lewat sedikit. Hari ini aku tidak boleh terlambat.
+Ponselku menunjukkan jam lima lewat sedikit. Hari ini aku tidak boleh terlambat.
 
 Di dapur, rumah masih sepi. Aku membuka kulkas dan mengambil wadah makan bertutup biru yang disiapkan Ibu semalam. Nasi dan ayam itu kupindahkan ke piring, lalu kuhangatkan sebentar. Setelah uapnya hilang, aku memasukkannya kembali ke wadah dan menutupnya rapat.
 
@@ -30,7 +30,7 @@ Aku tersenyum. Ibu berjalan ke dapur, membuka lemari, lalu mengambil botol minum
 
 “Yang itu kecil. Bawa ini saja.”
 
-Aku menerima botol tersebut. Ibu tidak bertanya macam-macam. Dia hanya memastikan tutupnya rapat sebelum menyerahkannya kepadaku.
+Aku menerima botol tersebut. Ibu memastikan tutupnya rapat sebelum menyerahkannya kepadaku.
 
 “Kalau sudah sampai, kabari.”
 
@@ -40,7 +40,7 @@ Aku berpamitan dan keluar rumah. Udara pagi masih terasa dingin, tetapi jalan ut
 
 ***
 
-Aku masuk melalui lobi utama, lalu mengikuti petunjuk menuju area persiapan operasi. Sesuai pesan Ayah semalam, ruang tunggunya berada tidak jauh dari sana.
+Aku masuk lewat lobi utama, lalu mengikuti petunjuk menuju area persiapan operasi. Sesuai pesan Ayah semalam, ruang tunggunya tidak jauh dari sana.
 
 Ayah sudah menungguku di ruang tunggu itu. Dia duduk dengan pakaian yang disiapkan rumah sakit, sementara tas kecilnya diletakkan di kursi sebelah. Rambutnya disisir rapi. Wajahnya terlihat lebih segar daripada yang kubayangkan, meski tangannya sesekali merapikan ujung lengan baju.
 
@@ -92,7 +92,7 @@ Aku menoleh. “Ayah sendiri?”
 
 Ayah tersenyum. “Sudah, Tik.”
 
-Aku mengangguk, meski tidak tahu apakah pertanyaan itu perlu kuulangi. Semalam aku sudah menyiapkan bekal, pagi tadi Ibu menambahkan botol minum, dan sekarang kami duduk bersebelahan seperti sedang menunggu giliran mengurus sesuatu. Hanya saja, kali ini aku tidak bisa memperkirakan berapa lama harus menunggu.
+Aku mengangguk, meski tidak tahu apakah pertanyaan itu perlu kuulangi. Semalam aku sudah menyiapkan bekal, pagi tadi Ibu menambahkan botol minum, dan sekarang kami duduk bersebelahan seperti sedang menunggu giliran mengurus sesuatu. Hanya saja, kali ini aku tidak bisa menebak berapa lama harus menunggu.
 
 Seorang petugas datang memanggil nama Ayah. Ayah berdiri perlahan. Aku ikut berdiri dan mengambil tas kecilnya.
 
@@ -132,7 +132,7 @@ Aku membaca pesan itu sambil tersenyum tipis. Bahkan dari rumah, Ibu masih bisa 
 
 Aku menyimpan ponsel dan meletakkan botol di samping kursi. Di hadapanku, pintu tempat Ayah masuk masih tertutup. Sesekali ada petugas yang keluar dan masuk, tetapi aku tidak tahu apakah salah satunya membawa kabar yang kutunggu.
 
-Aku tidak bisa membantu banyak hari ini. Tidak bisa menggantikan Ayah, tidak bisa mempercepat waktu, dan tidak bisa memastikan semuanya berjalan sesuai keinginanku.
+Aku tidak bisa banyak membantu hari ini. Tidak bisa menggantikan Ayah, tidak bisa mempercepat waktu, dan tidak bisa memastikan semuanya berjalan sesuai keinginanku.
 
 Yang bisa kulakukan hanya tetap berada di sini.
 
