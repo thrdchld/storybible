@@ -22,7 +22,7 @@ Aku membaca pesan itu dua kali, lalu membalas.
 
 Setelah itu, aku menyimpan ponsel dan beranjak dari meja.
 
-Di perjalanan pulang, aku mampir membeli air minum. Jalanan cukup padat, jadi aku tiba di rumah ketika langit sudah mulai gelap.
+Di perjalanan pulang, aku mampir beli air minum. Jalanan cukup padat, jadi aku tiba di rumah ketika langit sudah mulai gelap.
 
 Ibu sedang duduk di meja makan. Di depannya ada beberapa lembar kertas dan ponsel. Bukan daftar pesanan katering seperti yang biasa kulihat. Kali ini, layar ponselnya menampilkan beberapa foto pakaian.
 
@@ -120,25 +120,11 @@ Ibu menunjuk wadah itu. “Masukkan kulkas dulu. Besok pagi panaskan, baru dibaw
 
 Aku membuka kulkas dan meletakkan wadah itu di rak tengah.
 
-“Jangan lupa dipanaskan, ya,” kata Ibu.
+Ibu kembali mencuci piring. “Jangan lupa dimakan, ya.”
 
 “Iya, Ma.”
 
-Ibu kembali mencuci piring, seolah urusan itu selesai begitu saja.
-
-“Ma,” panggilku.
-
-“Hm?”
-
-“Makasih.”
-
-Ibu menoleh sebentar. “Enggak usah makasih segala. Yang penting jangan lupa dimakan.”
-
-Aku tertawa kecil. “Iya, Ma.”
-
-“Ya sudah. Besok jangan sampai bekalnya ketinggalan.”
-
-Aku menutup pintu kulkas. Dari belakang, suara air keran kembali terdengar. Ibu tidak bertanya lebih jauh soal operasi itu. Dia hanya menyiapkan satu porsi makanan karena tahu aku akan berangkat pagi dan mungkin tidak sempat mencari makan di rumah sakit.
+Aku menutup pintu kulkas. Ibu melanjutkan pekerjaannya, sementara aku membilas lap yang kupakai.
 
 Malam itu, sebelum masuk kamar, aku memeriksa alarm di ponsel. Jamnya sudah terpasang. Aku juga memastikan baterai ponsel cukup untuk besok, lalu meletakkannya di meja samping tempat tidur.
 

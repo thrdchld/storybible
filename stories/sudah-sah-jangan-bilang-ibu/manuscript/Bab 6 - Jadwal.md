@@ -60,7 +60,7 @@ Rani datang membawa map dan berhenti di samping mejaku.
 
 Rani meletakkan map di mejaku. “Ada apa?”
 
-“Aku perlu ke rumah sakit hari Kamis pagi. Mau izin setengah hari, mungkin lebih, tergantung jadwal.”
+“Kamis pagi aku mau ke rumah sakit. Ayah ada operasi, jadi aku mau mendampingi dari pagi. Aku perlu izin setengah hari, mungkin lebih, tergantung jadwal.”
 
 “Oh.” Rani menarik kursi kosong. “Ada yang bisa aku bantu?”
 
@@ -84,7 +84,7 @@ Aku membawa catatan jadwal ke ruangan Mbak Vero setelah menyelesaikan satu surel
 
 “Kenapa, Tik?”
 
-“Aku mau atur ulang jadwal hari Kamis. Ayah ada urusan di rumah sakit, dan aku perlu menemani dari pagi.”
+“Aku mau atur ulang jadwal hari Kamis. Ayah ada operasi, dan aku mau mendampingi dari pagi.”
 
 Mbak Vero menutup proposalnya. “Operasinya jadi Kamis?”
 
@@ -92,7 +92,7 @@ Mbak Vero menutup proposalnya. “Operasinya jadi Kamis?”
 
 “Sudah tahu harus datang jam berapa?”
 
-“Belum. Rumah sakit akan mengabari lagi. Aku mau atur dari sekarang supaya pekerjaan kantor tetap jalan.”
+“Belum. Rumah sakit akan mengabari lagi. Aku mau bereskan jadwal kantor dari sekarang supaya pekerjaan tetap jalan.”
 
 Aku menjelaskan soal rapat evaluasi dan berkas klien yang masih menunggu konfirmasi. Mbak Vero memeriksa kalender di komputernya, lalu meminta aku mengirim bahan rapat lebih awal. Rani bisa membantu membuka rapat kalau jadwalnya tetap seperti semula.
 

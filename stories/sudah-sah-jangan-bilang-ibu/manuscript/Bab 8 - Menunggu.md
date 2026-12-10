@@ -1,8 +1,8 @@
 **Bab 8: Menunggu**
 
-Alarm berbunyi sebelum matahari benar-benar naik. Aku bangun, mematikan alarm, lalu duduk sebentar di tepi kasur untuk mengumpulkan nyawa.
+Alarm berbunyi sebelum matahari benar-benar naik. Aku bangun, mematikan alarm, lalu duduk sebentar sampai rasa kantukku hilang.
 
-Ponselku menunjukkan jam lima lewat sedikit. Hari ini aku tidak boleh terlambat.
+Ponselku menunjukkan jam lima lewat sedikit. Aku langsung mandi dan bersiap. Aku ingin berangkat lebih awal supaya tidak terburu-buru kalau jalanan mulai ramai.
 
 Di dapur, rumah masih sepi. Aku membuka kulkas dan mengambil wadah makan bertutup biru yang disiapkan Ibu semalam. Nasi dan ayam itu kupindahkan ke piring, lalu kuhangatkan sebentar. Setelah uapnya hilang, aku memasukkannya kembali ke wadah dan menutupnya rapat.
 
@@ -36,13 +36,13 @@ Aku menerima botol tersebut. Ibu memastikan tutupnya rapat sebelum menyerahkanny
 
 “Iya, Ma.”
 
-Aku berpamitan dan keluar rumah. Udara pagi masih terasa dingin, tetapi jalan utama mulai ramai oleh kendaraan yang berangkat kerja. Sepanjang perjalanan, aku beberapa kali melihat jam di ponsel saat berhenti. Bukan karena takut terlambat bekerja. Untuk sekali ini, kalender kantor tidak sedang menungguku.
+Aku berpamitan dan keluar rumah. Udara pagi masih terasa dingin, tetapi jalan utama mulai ramai oleh kendaraan yang berangkat kerja. Sepanjang perjalanan, aku beberapa kali melihat jam di ponsel saat berhenti. Aku tidak ingin terlambat sampai di rumah sakit.
 
 ***
 
 Aku masuk lewat lobi utama, lalu mengikuti petunjuk menuju area persiapan operasi. Sesuai pesan Ayah semalam, ruang tunggunya tidak jauh dari sana.
 
-Ayah sudah menungguku di ruang tunggu itu. Dia duduk dengan pakaian yang disiapkan rumah sakit, sementara tas kecilnya diletakkan di kursi sebelah. Rambutnya disisir rapi. Wajahnya terlihat lebih segar daripada yang kubayangkan, meski tangannya sesekali merapikan ujung lengan baju.
+Ayah sudah menungguku di ruang tunggu itu. Tas kecilnya diletakkan di kursi sebelah. Rambutnya disisir rapi. Sesekali tangannya merapikan ujung lengan bajunya.
 
 “Yah.”
 
@@ -52,9 +52,9 @@ Aku mendekat dan meletakkan tas di kursi kosong. “Tadi jalanan belum terlalu r
 
 “Bagus. Ayah kira kamu bakal terjebak macet.”
 
-“Belum jam orang pulang kantor.”
+“Belum jam orang berangkat kantor.”
 
-Ayah tersenyum kecil. Aku duduk di sampingnya. Ayah beberapa kali merapikan ujung lengan baju, lalu meletakkan kedua tangan di atas paha.
+Ayah tersenyum kecil. Aku duduk di sampingnya. Kedua tangannya bertumpu di atas paha.
 
 “Gugup, Yah?”
 
@@ -66,7 +66,7 @@ Ayah terdiam sebentar sebelum tersenyum tipis. “Sedikit.”
 
 Aku menggeleng, meski telapak tanganku terasa dingin. “Sama.”
 
-Ayah mengangguk. Kami diam sebentar. Di sekitar kami, beberapa orang berbicara pelan. Ada yang sibuk melihat ponsel, ada yang berjalan menghampiri petugas, ada juga yang duduk sambil memegang map. Tidak ada yang benar-benar memperhatikan orang lain.
+Ayah mengangguk. Kami diam sebentar. Suara percakapan pelan terdengar dari beberapa orang yang menunggu di sekitar kami. Ada yang sibuk melihat ponsel, ada yang menghampiri petugas, ada juga yang duduk sambil memegang map.
 
 Aku mengeluarkan botol minum dari tas, lalu meletakkannya di dekat Ayah.
 
@@ -74,25 +74,7 @@ Aku mengeluarkan botol minum dari tas, lalu meletakkannya di dekat Ayah.
 
 “Dari rumah.”
 
-Ayah melihat botol itu. “Kamu sudah sarapan?”
-
-“Sudah.”
-
-“Jangan cuma minum kopi.”
-
-“Aku nggak minum kopi.”
-
-“Bagus.”
-
-Aku menoleh. “Ayah sendiri?”
-
-“Sudah.”
-
-“Bener?”
-
-Ayah tersenyum. “Sudah, Tik.”
-
-Aku mengangguk, meski tidak tahu apakah pertanyaan itu perlu kuulangi. Semalam aku sudah menyiapkan bekal, pagi tadi Ibu menambahkan botol minum, dan sekarang kami duduk bersebelahan seperti sedang menunggu giliran mengurus sesuatu. Hanya saja, kali ini aku tidak bisa menebak berapa lama harus menunggu.
+Ayah melihat botol itu, lalu kembali menatap ke arah pintu. Aku tidak bertanya apa-apa lagi. Kami duduk bersebelahan, sesekali melihat petugas yang keluar masuk.
 
 Seorang petugas datang memanggil nama Ayah. Ayah berdiri perlahan. Aku ikut berdiri dan mengambil tas kecilnya.
 
@@ -112,11 +94,13 @@ Ayah membiarkanku membawa tas itu. Sebelum mengikuti petugas, dia sempat menoleh
 
 Aku mengangguk. Ayah berjalan mengikuti petugas, lalu menghilang di balik pintu yang tidak bisa kulewati.
 
-Aku kembali ke kursi. Tas kecil Ayah masih ada di tanganku. Baru setelah duduk, aku sadar belum tahu harus meletakkannya di mana. Akhirnya tas itu kutaruh di pangkuan.
+Baru setelah Ayah tidak terlihat, aku sadar sejak tadi berusaha mencari sesuatu untuk dilakukan. Padahal semua yang perlu disiapkan sudah selesai. Aku sudah datang sesuai pesan, sudah bertemu Ayah, dan sekarang hanya bisa menunggu. Tidak ada jadwal yang bisa kuatur atau pekerjaan yang bisa kubereskan untuk membuat waktu berjalan lebih cepat.
 
-Waktu berjalan lebih lambat daripada biasanya. Aku membuka ponsel, membaca beberapa pesan kantor, lalu menutupnya lagi. Ada satu pesan dari Rani yang menanyakan berkas untuk rapat. Aku membalas singkat bahwa semua bahan sudah kukirim kemarin. Setelah itu, tidak ada lagi yang perlu kulakukan.
+Aku kembali ke kursi dengan tas kecil Ayah di tangan. Setelah duduk, kuletakkan tas itu di pangkuan.
 
-Aku membuka tas sendiri dan melihat wadah makan dari Ibu. Tutupnya masih rapat. Untuk pertama kalinya pagi itu, aku ingat bahwa aku belum benar-benar lapar. Aku hanya mengambil botol minum dan meneguk sedikit air.
+Beberapa kali aku melihat jam, lalu kembali menatap pintu. Aku membuka ponsel dan membaca beberapa pesan kantor, tetapi tidak ada yang perlu segera ditanggapi. Ada satu pesan dari Rani yang menanyakan berkas untuk rapat. Aku membalas singkat bahwa semua bahan sudah kukirim kemarin.
+
+Setelah itu, aku membuka tas sendiri dan melihat wadah makan dari Ibu. Tutupnya masih rapat. Aku belum merasa lapar, jadi bekal itu kubiarkan tetap di dalam tas. Aku mengambil botol minum dan meneguk sedikit air.
 
 Ponselku bergetar. Pesan dari Ibu muncul.
 
@@ -128,12 +112,10 @@ Balasannya datang beberapa saat kemudian.
 
 **Ya sudah. Jangan lupa makan.**
 
-Aku membaca pesan itu sambil tersenyum tipis. Bahkan dari rumah, Ibu masih bisa mengingatkan hal yang sama.
+Aku membaca pesan itu sambil tersenyum tipis. Bahkan dari rumah, Ibu masih mengingatkan hal yang sama.
 
-Aku menyimpan ponsel dan meletakkan botol di samping kursi. Di hadapanku, pintu tempat Ayah masuk masih tertutup. Sesekali ada petugas yang keluar dan masuk, tetapi aku tidak tahu apakah salah satunya membawa kabar yang kutunggu.
+Aku menyimpan ponsel dan meletakkan botol di samping kursi. Pintu tempat Ayah masuk masih tertutup. Sesekali ada petugas yang keluar dan masuk, tetapi aku tidak tahu apakah salah satunya membawa kabar yang kutunggu.
 
-Aku tidak bisa banyak membantu hari ini. Tidak bisa menggantikan Ayah, tidak bisa mempercepat waktu, dan tidak bisa memastikan semuanya berjalan sesuai keinginanku.
+Tidak ada lagi yang bisa kukerjakan di ruang tunggu itu. Aku hanya bisa menunggu sampai ada kabar tentang Ayah.
 
-Yang bisa kulakukan hanya tetap berada di sini.
-
-Jadi aku duduk, menjaga tas kecil Ayah di pangkuan, dan menunggu.
+Aku duduk di sana, menjaga tas kecilnya tetap di pangkuan. Sesekali pandanganku kembali ke pintu yang tadi dilewati Ayah.
