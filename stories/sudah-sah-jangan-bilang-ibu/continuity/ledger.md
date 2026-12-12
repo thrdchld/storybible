@@ -16,6 +16,7 @@ Dokumen ini mencatat perubahan keadaan cerita yang diperlukan untuk penulisan be
 | Bab | Waktu | Lokasi/tokoh | Peristiwa atau perubahan keadaan | Pengetahuan, janji, atau hal yang perlu diingat |
 |---|---|---|---|---|
 | Bab 1–5 | H sampai H+4 | Mengikuti naskah yang sudah tayang | Lihat naskah Bab 1–5 dan Story Bible untuk rincian kanon. | Tika dan Arga telah menikah diam-diam; Ibu Ratna belum tahu. Detail rahasia dan batas pengetahuan mengikuti Story Bible. |
+| Bab 9: Kabar | H+7, Kamis | Rumah sakit; Tika, Ayah, Arga, Ibu | Operasi bypass Ayah selesai dan kondisinya stabil. Ayah dipindahkan ke ICU untuk pemantauan dan masih belum sadar saat Tika menjenguk. | Tika sudah mengabari Arga sejak pagi bahwa ia ke rumah sakit untuk menemani Ayah. Tika memberi kabar perkembangan operasi kepada Arga dan Ibu. Ibu tetap di rumah dan menanyakan kabar serta kepulangan Tika. Ayah memasuki masa pemulihan awal. |
 
 ## Bab yang belum disahkan
 
