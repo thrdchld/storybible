@@ -3,7 +3,7 @@
 **Slug:** `sudah-sah-jangan-bilang-ibu`  
 **Status:** Berjalan  
 **Genre:** MetroPop romantic comedy  
-**Naskah:** Bab 1–8 tersedia; status persetujuan tiap bab mengikuti keputusan penulis dan catatan proyek.
+**Naskah:** Bab 1–10 tersedia; status persetujuan tiap bab mengikuti keputusan penulis dan catatan proyek.
 
 ## Dokumen proyek
 
