@@ -1,5 +1,23 @@
 **Bab 6: Jadwal**
 
+Selasa pagi, sebelum mulai bekerja, aku menelepon Ayah seperti yang kujanjikan kemarin.
+
+“Pagi, Yah. Kemarin Ayah mau tanya apa?”
+
+“Untuk hari Kamis, kamu bisa datang pagi?”
+
+“Bisa. Rumah sakit sudah kasih tahu jamnya?”
+
+“Belum pasti. Katanya keluarga sebaiknya sudah ada sebelum persiapan dimulai. Nanti kalau sudah ada kabar, Ayah telepon.”
+
+“Oke. Begitu Ayah tahu, kabari aku, ya. Aku atur pekerjaan dari sekarang.”
+
+“Jangan sampai merepotkan kantor.”
+
+“Aku bisa atur, Yah. Tenang saja.”
+
+Ayah mengucapkan terima kasih sebelum menutup telepon. Aku menyimpan ponsel dan membuka kalender kerja. Kamis masih dua hari lagi. Untuk sementara, hanya itu yang bisa kupastikan.
+
 Selasa siang, pesan Arga masuk ketika aku sedang memeriksa jadwal rapat.
 
 **Kamu pulang jam berapa hari ini?**
