@@ -1,208 +1,201 @@
 **Bab 6: Jadwal**
 
-Selasa pagi, sebelum mulai bekerja, aku menelepon Ayah seperti yang kujanjikan kemarin.
+Selasa pagi, sebelum mulai bekerja, aku menelepon Ayah. Kemarin sore dia mengirim pesan, katanya ada yang mau ditanyakan.
 
 “Pagi, Yah. Kemarin Ayah mau tanya apa?”
 
-“Untuk hari Kamis, kamu bisa datang pagi?”
+“Kamis kamu bisa datang pagi?”
 
-“Bisa. Rumah sakit sudah kasih tahu jamnya?”
+“Bisa. Memangnya rumah sakit sudah kasih jam operasi?”
 
-“Belum pasti. Katanya keluarga sebaiknya sudah ada sebelum persiapan dimulai. Nanti kalau sudah ada kabar, Ayah telepon.”
+“Belum. Tapi katanya keluarga sebaiknya datang sebelum persiapan dimulai.”
 
-“Oke. Begitu Ayah tahu, kabari aku, ya. Aku atur pekerjaan dari sekarang.”
+“Ya sudah. Nanti kalau sudah ada kabar, kasih tahu aku. Aku atur kerjaan dari sekarang.”
 
-“Jangan sampai merepotkan kantor.”
+Ayah sempat diam sebentar. “Kamu nggak perlu buru-buru kalau memang ada kerjaan.”
 
-“Aku bisa atur, Yah. Tenang saja.”
+“Bisa diatur, Yah. Kamis aku datang.”
 
-Ayah mengucapkan terima kasih sebelum menutup telepon. Aku menyimpan ponsel dan membuka kalender kerja. Kamis masih dua hari lagi. Untuk sementara, hanya itu yang bisa kupastikan.
+“Ya. Terima kasih, Tik.”
 
-Selasa siang, pesan Arga masuk ketika aku sedang memeriksa jadwal rapat.
+Telepon ditutup. Aku langsung membuka kalender kerja dan menandai hari Kamis. Jadwal rapat pagi harus kupindahkan. Soal jam pastinya, nanti saja setelah rumah sakit memberi kabar.
 
-**Kamu pulang jam berapa hari ini?**
+Menjelang siang, pesan Arga masuk.
 
-Aku membalas sambil membuka kalender.
+**Pulang jam berapa?**
 
-**Seperti biasa. Kenapa?**
+**Jam biasa. Kenapa?**
 
-**Mau ketemu sebentar. Ada yang perlu kita bicarakan sebelum Kamis.**
+**Ketemu, yuk. Sebelum Kamis.**
 
-Aku tersenyum sendiri membaca kalimat terakhir. Kalau orang lain yang mengirim pesan seperti itu, mungkin terdengar seperti ada masalah besar. Kalau Arga, bisa saja dia hanya ingin membahas hal yang sebenarnya bisa selesai lewat telepon.
+**Ada apa?**
 
-**Soal operasi Ayah atau lamaran kita?**
+**Mau bahas operasi Ayah sama lamaran kita.**
 
-Balasannya datang cepat.
+Aku membaca pesannya sambil menunggu Rani selesai menjelaskan perubahan dari klien. Dua hal itu memang perlu dibicarakan, tetapi aku penasaran kenapa Arga harus bertemu langsung.
 
-**Dua-duanya. Tapi aku lebih tertarik membahas lamaran kita.**
+**Bisa. Di tempat makan dekat kantormu? Jam enam?**
 
-Aku menahan tawa. Rani yang duduk di seberang meja sempat mengangkat kepala.
+**Boleh. Jangan telat.**
 
-“Kenapa?”
+**Kamu yang ngajak, kamu juga yang cerewet.**
 
-“Enggak. Ada pesan lucu.”
+**Supaya jelas dari awal.**
 
-“Dari siapa?”
-
-“Arga.”
-
-Rani mengangguk, lalu kembali ke layar komputernya. Aku meletakkan ponsel dan mengetik balasan terakhir.
-
-**Ketemu di tempat makan dekat kantormu. Jam enam?**
-
-**Oke. Jangan telat.**
-
-**Kamu yang ngajak, kamu yang nyuruh jangan telat.**
-
-**Biar adil.**
-
-Aku menggeleng sambil tersenyum, lalu kembali bekerja.
+Aku menggeleng kecil. Arga memang bisa membuat janji makan malam terdengar seperti jadwal rapat.
 
 ***
 
-Sore itu aku menyelesaikan satu laporan sebelum keluar kantor. Aku sempat memberi tahu Ibu bahwa akan makan di luar dan pulang sedikit terlambat. Ibu hanya berpesan supaya aku tidak lupa makan, lalu kembali sibuk dengan pekerjaannya.
+Sebelum pulang, aku menyelesaikan laporan yang masih terbuka. Aku juga sempat memberi tahu Ibu bahwa malam ini makan di luar dan mungkin pulang agak telat.
 
-Tempat makan yang kami pilih berada tidak jauh dari kantor Arga. Aku tiba beberapa menit sebelum pukul enam. Arga belum datang, jadi aku memesan minum dan memilih meja di bagian samping.
+“Makan yang benar. Jangan cuma minum,” pesannya.
 
-Dia muncul sekitar lima menit kemudian, masih mengenakan kemeja kerja. Tas laptop disampirkan di bahu.
+“Iya, Bu.”
+
+Tempat makan pilihan kami tidak jauh dari kantor Arga. Aku sampai beberapa menit sebelum jam enam dan memilih meja di dekat jendela. Arga belum kelihatan. Saat aku sedang membuka menu, dia datang dengan kemeja kerja dan tas laptop di bahu.
 
 “Katanya jangan telat,” kataku.
 
-“Aku masih masuk toleransi.”
+“Ini baru lima menit.”
 
-“Lima menit?”
+“Berarti kamu tahu kamu telat.”
 
-“Kalau kamu yang telat, aku kasih toleransi lebih.”
+“Aku juga tahu kamu belum pesan.”
 
-“Enak sekali aturannya.”
+“Karena nunggu kamu.”
 
-Arga menarik kursi di depanku. Dia meletakkan tas, lalu melihat gelas di mejaku.
+Arga menarik kursi. “Bagus. Aku juga belum makan.”
 
-“Sudah pesan makan?”
+“Terus, mana rapat pentingnya?”
 
-“Belum. Nunggu kamu.”
+Dia menurunkan tas laptop, lalu duduk. “Kita makan dulu. Aku lapar.”
 
-“Bagus. Aku belum makan juga.”
+“Katanya ada dua hal yang harus dibahas.”
 
-“Terus kenapa tadi bilang mau membahas dua hal? Aku kira kamu sudah menyiapkan agenda.”
+“Memangnya kalau lapar harus tetap rapat?”
 
-“Memangnya harus pakai presentasi?”
+Aku menutup menu. “Silakan pesan dulu, Pak.”
 
-“Kalau kamu bawa laptop, aku kira begitu.”
+Arga tertawa dan memanggil pelayan. Setelah kami memesan, dia mengeluarkan ponsel, membuka catatan, lalu menyodorkannya kepadaku.
 
-Arga tertawa kecil. Dia memanggil pelayan dan memesan makanan untuk kami. Setelah pelayan pergi, dia mengeluarkan ponsel, membuka sesuatu, lalu meletakkannya di tengah meja.
-
-“Apa itu?”
-
-“Catatan.”
-
-Aku menatap layar. Ada beberapa poin pendek: susunan acara, pakaian, keluarga yang datang, dan ucapan saat lamaran.
+Aku melihat layar. Ada beberapa poin tentang susunan acara, pakaian, keluarga yang datang, sampai ucapan saat lamaran.
 
 “Kamu bikin daftar?”
 
 “Biar nggak ada yang kelewat.”
 
+“Sampai ucapan juga?”
+
+“Memangnya kenapa?”
+
 “Ga, kita mau lamaran, bukan audit kredit.”
 
-“Justru karena ini lamaran, aku nggak mau ada yang kelewat.”
+“Kalau nanti aku salah ngomong, kamu juga yang protes.”
 
-Aku membaca poin terakhir sekali lagi. “Ucapan saat lamaran?”
+Aku menggulir layar sampai ke bagian bawah. “Ucapan saat lamaran. Kamu mau bilang apa?”
 
-“Iya. Nanti aku harus bilang apa?”
-
-Aku mengangkat alis. “Kamu belum tahu?”
-
-“Kalau menurutmu?”
+“Belum tahu. Menurutmu?”
 
 “Bilang saja mau minta izin menikahi aku.”
 
-Arga menatapku beberapa detik. “Kita sudah menikah.”
+Arga menatapku. “Kita sudah menikah.”
 
-“Makanya jangan sampai salah ngomong.”
+“Justru itu. Jangan sampai kamu keceplosan.”
 
-Dia menyandarkan punggung. “Berarti aku harus pura-pura belum pernah mengucapkan janji yang sama?”
+Dia mengambil kembali ponselnya. “Waktu akad dulu aku nggak perlu latihan.”
 
-“Kurang lebih.”
+“Sekarang beda. Ada penonton.”
 
-“Sulit juga. Waktu itu aku nggak perlu latihan.”
+“Dan kamu yang paling mungkin ketawa duluan.”
 
-Aku tertawa, lalu mengambil ponsel dan memotret catatannya.
+“Kalau ucapanmu aneh, salah siapa?”
 
-“Jangan disebar,” katanya.
+Arga menggeleng sambil tersenyum. Aku mengambil ponselku dan memotret catatannya.
 
-“Tenang. Ini bukti kalau suamiku punya daftar pekerjaan untuk melamar istrinya sendiri.”
+“Buat apa?” tanyanya.
 
-“Kalau begitu, simpan baik-baik. Bisa jadi dokumen penting.”
+“Bukti. Kalau nanti kamu bilang nggak pernah menyusun daftar ini, aku punya fotonya.”
 
-Makanan datang. Kami berhenti membicarakan daftar itu sebentar. Arga menggeser piring sambal ke tengah, lalu mengambil sendok yang tadi diletakkan terlalu jauh dariku.
+“Jangan sampai masuk grup keluarga.”
 
-“Jadi, menurutmu bagian mana yang paling perlu kita siapkan?” tanyanya setelah kami mulai makan.
+“Tenang. Aku masih sayang reputasimu.”
 
-“Cerita kita.”
+Makanan datang. Arga menggeser piring sambal ke tengah meja, lalu menyodorkan sendok yang tadi tertinggal di dekatnya. Kami mulai makan sambil membicarakan rencana lamaran.
 
-“Cerita yang mana?”
+“Kalau keluargamu tanya kapan kita mulai menyiapkan acara, jawabannya tetap sama?” tanyaku.
 
-“Cerita bagaimana kamu melamar aku. Kapan pertama kali bicara ke Ibu, kapan keluarga kita bertemu, hal-hal begitu.”
+“Iya. Aku sudah bilang ke Ibu kalau keluarga kita sedang cari waktu yang cocok.”
 
-Arga mengangguk. “Keluargaku sudah tahu aku mau melamar. Mereka mengira kita memang sedang menyiapkan semuanya dari awal.”
+“Kalau Ibu tanya kapan pertama kali kamu bicara ke keluargamu?”
 
-“Dan Ibu juga mengira begitu.”
+“Setelah kita sepakat soal lamaran.”
 
-“Berarti kita tinggal menjaga cerita masing-masing tetap sama.”
+Aku mengangguk. “Jangan sampai ceritamu beda dengan ceritaku.”
 
-“Gampang kalau cuma berdua. Yang susah kalau ada yang tanya detail.”
+“Makanya aku mau kita samakan sekarang.”
 
-Arga menunjuk ponselnya. “Makanya aku catat.”
+“Kalau ada yang tanya detail yang nggak kita siapkan?”
 
-Aku menghela napas dibuat-buat. “Aku menikah dengan manusia atau petugas administrasi?”
+“Jawab seperlunya. Jangan malah menambah cerita.”
 
-“Dua-duanya. Bedanya, yang ini bisa kamu ajak makan.”
+“Ini nasihat dari orang yang bikin daftar sampai ucapan?”
 
-Aku tertawa. Untuk beberapa saat, pembicaraan kami beralih ke hal-hal kecil. Arga bercerita tentang rekan kerjanya yang salah mengirim berkas ke nasabah. Aku membalas dengan cerita Rani yang hampir mengirim denah acara lama ke klien. Tidak ada yang istimewa, tetapi aku suka bagian seperti ini, ketika kami bisa mengobrol tanpa harus mengatur kalimat untuk orang lain.
+“Daftar itu untuk mencegah kita lupa, bukan untuk menambah kebohongan.”
 
-Sebelum pulang, aku mengingatkan Arga soal operasi Ayah.
+Aku tertawa. “Bedanya tipis.”
 
-“Besok kalau rumah sakit sudah memberi jam pastinya, aku kabari kamu.”
+Arga menyimpan ponselnya. Setelah itu obrolan kami beralih ke kantor. Dia bercerita tentang rekan kerjanya yang salah mengirim berkas ke nasabah. Aku balas cerita Rani yang hampir mengirim denah acara lama ke klien. Arga beberapa kali menyela untuk bertanya bagian yang menurutnya lucu, meski menurutku kejadian itu biasa saja.
 
-“Kalau belum ada kabar sampai malam?”
+Saat pelayan mengambil piring kosong, Arga mengambil tisu dan menyodorkannya kepadaku. “Kamu tadi bilang mau cerita soal klien yang minta ganti susunan acara. Jadi?”
 
-“Aku tanya lagi ke Ayah.”
+“Sudah beres. Yang bikin repot justru tambahan kursinya.”
 
-“Kamis aku bisa menyusul kalau memang dibutuhkan.”
+“Banyak?”
 
-Aku menggeleng. “Jangan dulu. Aku juga belum tahu bagaimana situasinya nanti. Aku kabari kalau ada yang perlu kamu bantu.”
+“Dua belas.”
 
-Arga memasukkan ponsel ke saku. “Oke. Tapi jangan merasa harus mengurus semuanya sendiri.”
+Arga mengangguk serius. “Pantas dari tadi kamu kelihatan capek.”
 
-“Aku tahu.”
+“Jangan mulai. Aku sudah nggak mau lihat kursi sampai besok.”
 
-Dia menatapku sejenak, lalu mengangguk. Tidak ada nasihat panjang setelah itu. Dia hanya mengambil tas laptopku yang tadi kusandarkan di kursi sebelah dan menyerahkannya.
+“Baik. Malam ini kita bahas hal lain.”
 
-“Ini punya kamu.”
+Aku menyipitkan mata. “Kamu mau bahas apa lagi?”
 
-“Kirain mau kamu bawakan sampai rumah.”
+“Operasi Ayah.”
 
-“Kalau aku antar, nanti kamu malah ditanya Ibu kenapa pulang sama aku.”
+“Oh, iya. Rumah sakit belum kasih jamnya. Kalau sudah ada kabar besok, aku kasih tahu.”
 
-“Bisa saja bilang kebetulan.”
+“Aku bisa menyusul hari Kamis kalau kamu perlu.”
 
-“Terus kalau ditanya kenapa kebetulannya sering?”
+“Lihat situasinya dulu. Aku juga belum tahu nanti harus bagaimana.”
 
-Aku tertawa. “Ya sudah, pulang sendiri-sendiri.”
+“Oke. Kabari saja.”
 
-Kami keluar dari tempat makan dan berpisah di area parkir. Sebelum memakai helm, Arga mengangkat ponselnya.
+Aku mengangguk. Arga tidak mendesak. Dia hanya mengingatkan supaya aku memberi kabar kalau ada yang perlu dibantu.
 
-“Kirim foto catatan tadi. Aku mau rapikan.”
+***
 
-“Katanya sudah rapi.”
+Kami keluar setelah selesai makan. Di area parkir, Arga mengingatkanku soal foto catatan tadi.
 
-“Belum ada bagian tentang siapa yang harus mengingatkan kamu makan.”
+“Kirim fotonya, ya. Aku mau rapikan.”
 
-“Itu bukan urusan lamaran.”
+“Memangnya masih kurang rapi?”
 
-“Urusan suami.”
+“Belum ada bagian siapa yang harus mengingatkan kamu makan.”
 
-Aku memasang helm sambil tersenyum. “Nanti aku kirim.”
+“Itu nggak perlu masuk daftar lamaran.”
 
-Arga menunggu sampai aku menyalakan motor sebelum berjalan ke motornya sendiri. Kami pulang ke arah yang berbeda, dengan daftar lamaran yang sama tersimpan di ponsel masing-masing.
+“Bukan daftar lamaran. Itu tugas suami.”
 
+Aku tertawa sambil memakai helm. “Nanti aku kirim.”
+
+Arga mengambil tas laptopnya, lalu berjalan ke motornya. Aku baru menyalakan motor ketika ponselku berbunyi. Pesan darinya masuk.
+
+**Jangan lupa kirim foto. Hati-hati di jalan.**
+
+Aku membalas singkat sebelum memasukkan ponsel ke tas.
+
+**Iya, cerewet. Kamu juga.**
+
+Arga sudah memakai helm. Dia mengangkat tangan sebentar sebelum menyalakan motornya. Kami keluar dari parkiran lewat pintu yang berbeda.
