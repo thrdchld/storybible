@@ -67,6 +67,20 @@ File ini menjadi tempat mencatat koreksi, larangan pengulangan, dan preferensi r
 - Jangan menumpuk gestur atau detail indrawi dekoratif. Setiap detail harus relevan dan membantu adegan.
 - Saat revisi, periksa keseimbangan *show* dan *tell* pada keseluruhan adegan, bukan mengganti setiap kalimat yang bersifat langsung.
 
+### CR-008 — Genre komedi romantis harus terasa di dalam adegan
+**Status:** Berlaku terus
+
+- Novel ini adalah komedi romantis MetroPop. Jangan sampai bab-babnya berubah menjadi drama keluarga atau laporan persiapan acara tanpa unsur komedi romantis yang nyata.
+- Hubungan Tika dan Arga harus terasa sebagai hubungan suami istri, bukan hanya dua orang yang membicarakan rencana lamaran. Ketika berdua, tampilkan kenyamanan, kebiasaan, perhatian, godaan, candaan pribadi, atau kedekatan yang wajar.
+- Rahasia pernikahan mereka adalah sumber komedi utama: mereka bisa bersikap seperti pasangan saat aman, lalu harus menyesuaikan sikap ketika ada orang lain. Gunakan situasi, timing, improvisasi, dan kecanggungan secara alami.
+- Jangan memaksakan lelucon pada adegan serius. Namun, jangan biarkan beberapa bab berturut-turut kehilangan humor dan romansa sama sekali tanpa alasan cerita yang kuat.
+- Variasikan interaksi. Jangan hanya memakai dialog koordinasi, pertanyaan kabar, atau pembicaraan daftar pekerjaan.
+- Humor harus muncul dari karakter dan situasi, bukan dari membuat tokoh bodoh atau mengulang punchline.
+- Romansa tidak cukup berupa perhatian praktis atau pernyataan bahwa mereka saling menyayangi. Tampilkan chemistry, rasa nyaman, ketertarikan, dan kehidupan kecil sebagai pasangan.
+- Jaga nada urban yang ringan dan membumi. Hindari prosa terlalu puitis, refleksi otomatis, kalimat abstrak, dan penutup yang terdengar seperti kutipan motivasi.
+- Jangan menulis setiap adegan dengan pola yang sama. Variasikan pembukaan, tempo, panjang dialog, konflik kecil, dan penutup.
+- Hapus kalimat pengisi yang mengumumkan perubahan tanpa kejadian konkret, misalnya sesuatu "mulai bergerak lagi" atau "terasa berbeda", kecuali konteks benar-benar memberi makna spesifik.
+
 ## Riwayat penerapan
 
 ### Revisi Bab 6

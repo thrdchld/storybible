@@ -41,6 +41,9 @@ Saat menulis:
 - Hindari menyebut emosi atau menjelaskan maksud adegan jika tindakan dan konteks sudah menyampaikannya. Namun, gunakan *telling* untuk transisi, ringkasan, dan informasi yang tidak perlu didramatisasi.
 - Jangan mengubah semua kalimat menjadi adegan atau menambahkan detail indrawi tanpa fungsi. Tujuannya pengalaman pembaca, bukan memperpanjang prosa.
 - Bahasa mengikuti suara tokoh, hubungan, situasi, dan medium. Hindari bahasa kaku, slang tempelan, frasa generik, dan pola AI-slop.
+- Jaga kesetiaan pada genre proyek. Konflik dan informasi plot tidak boleh terus-menerus mengambil alih unsur utama genre.
+- Variasikan ritme dan fungsi adegan. Jangan memakai pola pembukaan, percakapan, refleksi, dan penutup yang sama di setiap bab.
+- Jangan menambahkan renungan atau kalimat puitis sebagai penutup otomatis. Pilih akhir yang paling kuat berdasarkan kejadian konkret bab tersebut.
 
 Selesaikan draf bab sebelum memoles kalimat satu per satu, kecuali ada masalah logika yang menghambat kelanjutan.
 
@@ -71,6 +74,10 @@ Lakukan secara terarah, bukan dengan kewajiban mencari-cari kekurangan:
 - Apakah ada kalimat yang menjelaskan ulang sesuatu yang sudah terlihat dari tindakan, gestur, atau dialog?
 - Apakah tempo, humor, suasana, pembukaan, dan penutup bekerja?
 - Apakah ada pengulangan atau penjelasan berlebihan yang benar-benar mengganggu?
+- Apakah unsur genre yang dijanjikan benar-benar hadir dalam adegan, atau hanya tertulis sebagai label proyek?
+- Apakah humor, romansa, ketegangan, atau unsur genre lainnya muncul secara organik dan seimbang sesuai kebutuhan bab?
+- Apakah nada narasi sesuai dengan suara dan genre, bukan terlalu puitis, abstrak, datar, atau monoton?
+- Apakah bab terasa seperti rangkaian kejadian yang hidup, bukan laporan kegiatan atau daftar administrasi?
 
 Jangan mengubah bahasa hanya karena pemeriksa lebih menyukai alternatif lain. Jangan menghapus dialog keseharian hanya karena tidak membawa informasi baru.
 

@@ -30,6 +30,17 @@ Dokumen ini berlaku untuk seluruh judul di repo.
 - Jangan mengubah bagian yang sudah bekerja hanya demi membuatnya berbeda. Setiap perubahan harus punya alasan yang jelas.
 - Gunakan prinsip *show, don't tell* secara selektif: utamakan tindakan, detail indrawi, gestur, pilihan kata, dan respons konkret ketika itu membuat pembaca ikut mengalami adegan. Jangan selalu menamai emosi atau menjelaskan makna yang sudah terlihat dari adegan.
 
+## Kesetiaan pada genre dan suara cerita
+
+- Genre bukan label di README. Setiap bab harus benar-benar menghadirkan pengalaman yang dijanjikan genre proyek, sesuai kebutuhan alur dan karakter.
+- Jangan membiarkan satu jenis adegan (misalnya koordinasi, penjelasan konflik, atau refleksi batin) mendominasi sampai unsur utama genre menghilang.
+- Variasikan bentuk adegan, ritme, energi, dan fungsi: interaksi, konflik, humor, keintiman, ketegangan, dan transisi sesuai kebutuhan cerita.
+- Jangan mengubah setiap kejadian menjadi renungan atau kalimat penutup yang terdengar puitis. Kalimat indah bukan tujuan tersendiri.
+- Hindari narasi abstrak yang hanya menyimpulkan bahwa sesuatu berubah, bergerak, terasa, atau bermakna tanpa menunjukkan kejadian konkret yang mendasarinya.
+- Jangan menutup setiap adegan atau bab dengan aforisme, metafora, atau refleksi. Akhiri pada tindakan, dialog, keputusan, kejutan, atau gambaran konkret jika itu lebih kuat.
+- Dialog dan tindakan sehari-hari boleh sederhana, lucu, canggung, hangat, atau berantakan. Jangan membuat semua tokoh terdengar seperti narator yang sedang menyusun kutipan.
+- Sebelum menyerahkan bab, periksa apakah pembaca benar-benar mendapat unsur genre yang dijanjikan, bukan hanya informasi plot.
+
 ## Penggambaran adegan (*show, don't tell*)
 
 - Terapkan *show, don't tell* ketika adegan membutuhkan keterlibatan emosional, ketegangan, kedekatan, suasana, atau perubahan sikap. Bangun pengalaman pembaca melalui tindakan, gestur, detail indrawi, dialog, pilihan benda, dan reaksi tokoh.
