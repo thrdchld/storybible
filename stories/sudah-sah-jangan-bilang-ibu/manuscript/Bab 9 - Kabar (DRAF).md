@@ -8,7 +8,7 @@ Ponselku bergetar.
 
 **Bagaimana kabarnya?**
 
-Pesan dari Arga. Aku baru sadar sudah cukup lama sejak terakhir kali menghubunginya.
+Pesan dari Arga. Dia baru membalas pesanku tadi pagi, saat aku mengabarinya bahwa aku akan ke rumah sakit untuk menemani Ayah menjalani operasi.
 
 **Belum ada kabar. Masih menunggu.**
 
@@ -92,4 +92,4 @@ Aku membuka tas dan mengeluarkan bekal yang tadi pagi disiapkan Ibu. Nasi dan ay
 
 Ayah masih harus melewati masa pemulihan. Aku belum tahu kapan dia bisa sadar, apalagi kapan bisa pulang. Untuk saat ini, dokter hanya bisa memantau perkembangannya dan kami harus menunggu.
 
-Setidaknya, operasi yang sejak beberapa hari terakhir memenuhi pikiranku sudah selesai. Aku masih duduk di rumah sakit, masih menggenggam ponsel, dan masih belum tahu apa yang akan terjadi besok. Namun, untuk pertama kalinya sejak Ayah masuk ke ruang operasi, aku bisa menarik napas sedikit lebih lega.
+Setidaknya, operasi yang sejak beberapa hari terakhir memenuhi pikiranku sudah selesai. Aku meletakkan ponsel di pangkuan, lalu menyandarkan punggung ke kursi. Bahuku yang sejak tadi tegang akhirnya turun sedikit. Besok masih belum jelas, dan Ayah masih harus melewati masa pemulihan. Untuk sekarang, aku membiarkan diriku duduk sebentar tanpa terus-menerus menatap pintu.

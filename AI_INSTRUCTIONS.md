@@ -28,6 +28,15 @@ Dokumen ini berlaku untuk seluruh judul di repo.
 - Pertahankan format publikasi yang ditentukan masing-masing proyek.
 - Jangan menghapus dialog keseharian hanya karena tidak menambah informasi atau tidak menggerakkan plot. Nilai fungsi relasi, karakter, suasana, dan ritmenya.
 - Jangan mengubah bagian yang sudah bekerja hanya demi membuatnya berbeda. Setiap perubahan harus punya alasan yang jelas.
+- Gunakan prinsip *show, don't tell* secara selektif: utamakan tindakan, detail indrawi, gestur, pilihan kata, dan respons konkret ketika itu membuat pembaca ikut mengalami adegan. Jangan selalu menamai emosi atau menjelaskan makna yang sudah terlihat dari adegan.
+
+## Penggambaran adegan (*show, don't tell*)
+
+- Terapkan *show, don't tell* ketika adegan membutuhkan keterlibatan emosional, ketegangan, kedekatan, suasana, atau perubahan sikap. Bangun pengalaman pembaca melalui tindakan, gestur, detail indrawi, dialog, pilihan benda, dan reaksi tokoh.
+- Hindari menjelaskan emosi atau makna setelah tindakan dan dialog sudah cukup memperlihatkannya. Beri ruang bagi pembaca untuk menyimpulkan.
+- Jangan menerapkannya secara kaku. *Telling* tetap berguna untuk transisi waktu, ringkasan, informasi penghubung, dan bagian yang memang perlu bergerak cepat.
+- Jangan menumpuk detail indrawi atau gestur dekoratif. Pilih detail yang spesifik, relevan, dan punya fungsi dalam adegan.
+- Saat audit, tandai bagian yang terlalu menjelaskan atau menyebut emosi tanpa pengalaman adegan yang mendukung. Usulkan perubahan hanya jika hasilnya membuat adegan lebih hidup atau lebih jelas.
 
 ## Standar bahasa Indonesia
 

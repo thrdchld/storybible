@@ -10,6 +10,8 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 - Bab 1 dibuka *in medias res* di meja makan. Ibu bertanya, "Kata Bu RT, kamu minta surat nikah?" Buku nikah ada di dalam tas di pangkuan Tika.
 - Panjang minimal 700 kata per bab, ideal 750 sampai 950 kata.
 - Bahasa Indonesia percakapan yang ringan dan mengalir. Hal rumit dijelaskan sederhana. Kata Inggris dipakai sewajarnya, bukan terjemahan harfiah.
+- Terapkan *show, don't tell* secara selektif untuk membangun *theatre of mind*: dalam adegan yang membutuhkan dampak emosional atau suasana, gunakan tindakan, gestur, detail indrawi, dialog, dan reaksi konkret agar pembaca mengalami kejadian bersama Tika. Hindari menyebut emosi atau menerangkan makna yang sudah tampak dari adegan.
+- *Telling* tetap digunakan untuk transisi, ringkasan, dan informasi penghubung yang tidak perlu dijadikan adegan. Jangan memaksakan dramatisasi atau menambahkan detail indrawi tanpa fungsi.
 - Tanpa em dash. Tanpa kutipan atau epigraf pembuka bab.
 - Istilah asing non-baku dicetak miring.
 - Nama lokasi komersial, perusahaan, merek, dan produk dibuat fiktif tetapi realistis, atau disebut generik.

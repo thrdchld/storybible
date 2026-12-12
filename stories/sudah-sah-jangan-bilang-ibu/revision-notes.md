@@ -57,6 +57,16 @@ File ini menjadi tempat mencatat koreksi, larangan pengulangan, dan preferensi r
 - Hapus atau ubah dialog hanya jika tidak alami, mengulang tanpa fungsi, bertentangan dengan konteks, atau mengganggu alur.
 - Saat mengaudit dialog, nilai juga dampak emosionalnya terhadap hubungan antartokoh, bukan hanya fungsi informasinya.
 
+### CR-007 — Terapkan *show, don't tell* secara selektif
+**Status:** Berlaku terus
+
+- Gunakan tindakan, gestur, detail indrawi, dialog, dan reaksi konkret untuk membangun adegan yang perlu menghadirkan emosi, ketegangan, kedekatan, suasana, atau perubahan sikap.
+- Jangan buru-buru menamai emosi atau menjelaskan makna jika pembaca sudah bisa menangkapnya dari tindakan dan konteks.
+- Tujuannya membangun *theatre of mind*: pembaca dapat membayangkan dan ikut merasakan kejadian, bukan hanya menerima laporan tentang apa yang dirasakan tokoh.
+- Jangan menerapkannya secara mekanis. *Telling* tetap tepat untuk transisi, ringkasan, informasi penghubung, dan bagian yang perlu bergerak cepat.
+- Jangan menumpuk gestur atau detail indrawi dekoratif. Setiap detail harus relevan dan membantu adegan.
+- Saat revisi, periksa keseimbangan *show* dan *tell* pada keseluruhan adegan, bukan mengganti setiap kalimat yang bersifat langsung.
+
 ## Riwayat penerapan
 
 ### Revisi Bab 6

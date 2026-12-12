@@ -37,6 +37,9 @@ Saat menulis:
 - Pertahankan dialog keseharian yang membangun kedekatan, kebiasaan, perhatian, humor, karakter, atau suasana. Dialog tidak harus selalu memajukan plot.
 - Jangan mengganti percakapan alami dengan ringkasan hanya demi mempersingkat bab.
 - Jangan memaksakan humor, petunjuk, atau pengungkapan besar pada setiap bab.
+- Gunakan *show, don't tell* secara selektif pada adegan yang perlu membangun *theatre of mind*: biarkan tindakan, gestur, detail indrawi, dialog, dan reaksi konkret membantu pembaca membayangkan serta merasakan kejadian.
+- Hindari menyebut emosi atau menjelaskan maksud adegan jika tindakan dan konteks sudah menyampaikannya. Namun, gunakan *telling* untuk transisi, ringkasan, dan informasi yang tidak perlu didramatisasi.
+- Jangan mengubah semua kalimat menjadi adegan atau menambahkan detail indrawi tanpa fungsi. Tujuannya pengalaman pembaca, bukan memperpanjang prosa.
 - Bahasa mengikuti suara tokoh, hubungan, situasi, dan medium. Hindari bahasa kaku, slang tempelan, frasa generik, dan pola AI-slop.
 
 Selesaikan draf bab sebelum memoles kalimat satu per satu, kecuali ada masalah logika yang menghambat kelanjutan.
@@ -64,6 +67,8 @@ Lakukan secara terarah, bukan dengan kewajiban mencari-cari kekurangan:
 - Apakah adegan terasa hidup dan punya fungsi emosional?
 - Apakah dialog terdengar alami dan suara tokoh tetap berbeda?
 - Apakah narasi, dialog, dan transisi tersambung dengan jelas?
+- Apakah adegan penting memberi pengalaman konkret kepada pembaca, bukan hanya memberitahu emosi atau maknanya?
+- Apakah ada kalimat yang menjelaskan ulang sesuatu yang sudah terlihat dari tindakan, gestur, atau dialog?
 - Apakah tempo, humor, suasana, pembukaan, dan penutup bekerja?
 - Apakah ada pengulangan atau penjelasan berlebihan yang benar-benar mengganggu?
 

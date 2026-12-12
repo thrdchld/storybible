@@ -23,6 +23,8 @@ Ikuti [Alur Kerja Penulisan Novel](../../docs/WORKFLOW.md).
 
 **Rencana tiga bab, penulisan satu bab.** Buat kerangka tiga bab ke depan untuk menjaga arah dan hubungan sebab-akibat. Kerangka bab kedua dan ketiga bersifat sementara. Rancang rinci hanya bab yang sedang dikerjakan, lalu tulis, audit, revisi, dan minta persetujuan untuk bab itu sebelum melanjutkan.
 
+Gunakan prinsip *show, don't tell* ketika adegan perlu membangun emosi, suasana, ketegangan, atau kedekatan. Utamakan tindakan, gestur, detail indrawi, dialog, dan reaksi konkret agar pembaca dapat membayangkan serta merasakan adegan (*theatre of mind*). Terapkan dengan selektif, bukan sebagai larangan terhadap *telling*: ringkasan, transisi, dan informasi penghubung tetap boleh disampaikan langsung. Hindari detail dekoratif dan penjelasan emosi yang mengulang apa yang sudah ditunjukkan adegan.
+
 Setiap bab melewati dua fokus pemeriksaan:
 1. **Fakta dan kontinuitas:** logika, waktu, lokasi, komunikasi, pengetahuan tokoh, kanon, dan catatan revisi.
 2. **Kualitas cerita:** kewajaran dialog, suara tokoh, hubungan narasi-dialog, suasana, humor, dan tempo. Pemeriksaan ini mencari masalah yang berdampak, bukan memaksakan perubahan gaya.
