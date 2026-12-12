@@ -11,15 +11,13 @@ Dokumen ini mencatat perubahan keadaan cerita yang diperlukan untuk penulisan be
 - Gunakan penanda waktu yang sudah dipakai dalam Story Bible (H, H+1, dan seterusnya).
 - Jangan membuat register rahasia, benda, atau karakter terpisah jika informasinya masih bisa dicatat ringkas di tabel ini.
 
-## Keadaan cerita yang disetujui
+## Keadaan cerita yang disetujui\n\nBab 1–5 tetap menjadi kanon karena sudah tayang. Bab 6–10 versi terdahulu telah dibuka kembali oleh penulis; keterangan persetujuan lama di bawah ini tidak lagi menjadikan versi tersebut acuan untuk penulisan baru.
 
 | Bab | Waktu | Lokasi/tokoh | Peristiwa atau perubahan keadaan | Pengetahuan, janji, atau hal yang perlu diingat |
 |---|---|---|---|---|
 | Bab 1–5 | H sampai H+4 | Mengikuti naskah yang sudah tayang | Lihat naskah Bab 1–5 dan Story Bible untuk rincian kanon. | Tika dan Arga telah menikah diam-diam; Ibu Ratna belum tahu. Detail rahasia dan batas pengetahuan mengikuti Story Bible. |
-| Bab 6: Jadwal | Sesuai urutan waktu dalam naskah | Lihat naskah Bab 6 | Bab disetujui penulis dan menjadi bagian dari kanon. | Gunakan naskah final sebagai acuan kontinuitas. |
-| Bab 7: Bekal | Sesuai urutan waktu dalam naskah | Lihat naskah Bab 7 | Bab disetujui penulis dan menjadi bagian dari kanon. | Gunakan naskah final sebagai acuan kontinuitas. |
-| Bab 8: Menunggu | H+6, Rabu | Lihat naskah Bab 8 | Bab disetujui penulis dan menjadi bagian dari kanon. | Menjadi kejadian sebelum operasi Ayah pada H+7. Gunakan naskah final sebagai acuan kontinuitas. |
-| Bab 9: Kabar | H+7, Kamis | Rumah sakit; Tika, Ayah, Arga, Ibu | Operasi bypass Ayah selesai dan kondisinya stabil. Ayah dipindahkan ke ICU untuk pemantauan dan masih belum sadar saat Tika menjenguk. | Tika sudah mengabari Arga sejak pagi bahwa ia ke rumah sakit untuk menemani Ayah. Tika memberi kabar perkembangan operasi kepada Arga dan Ibu. Ibu tetap di rumah dan menanyakan kabar serta kepulangan Tika. Ayah memasuki masa pemulihan awal. |
+| Bab 6–9 versi terdahulu | H+5 sampai H+7 (mengikuti draf lama) | Naskah lama Bab 6–9 | Pernah disetujui sebagai versi kerja, tetapi dibuka kembali oleh penulis untuk revisi arah genre. | Bukan acuan kanon untuk draf baru. Gunakan hanya sebagai bahan yang boleh dipilih, diubah, atau dibuang. Fakta dasar Story Bible dan Bab 1–5 tetap berlaku. |
+| Bab 10 versi terdahulu | Setelah H+7 (mengikuti draf lama) | Naskah lama Bab 10 | Draf lama ditolak untuk dilanjutkan dan harus ditulis ulang dari struktur adegan. | Bukan acuan kanon. Jangan mempertahankan adegan atau kalimat hanya karena sudah ada di draf lama. |
 
 ## Bab yang belum disahkan
 

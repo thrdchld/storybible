@@ -15,8 +15,8 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 - Tanpa em dash. Tanpa kutipan atau epigraf pembuka bab.
 - Istilah asing non-baku dicetak miring.
 - Nama lokasi komersial, perusahaan, merek, dan produk dibuat fiktif tetapi realistis, atau disebut generik.
-- Bab yang sudah tayang adalah kanon permanen. Perbaikan logika dilakukan maju di bab berikutnya. Setiap bab selesai wajib disertai Prompt Estafet sesuai bagian E.
-- Komedi lahir dari situasi dan tiga versi kebohongan, bukan dari merendahkan Ibu atau membuat Tika bodoh.
+- Bab 1–5 sudah tayang dan menjadi kanon permanen. Jangan mengubahnya untuk menambal bab berikutnya. Bab 6 dan seterusnya yang belum tayang dapat dibuka kembali sebagai draf revisi. Prompt Estafet dibuat di chat hanya setelah penulis menyetujui bab dan meminta kelanjutan.
+- Komedi romantis adalah rasa utama novel. Komedi lahir dari situasi pernikahan rahasia, tiga versi kebohongan, improvisasi, godaan, kebiasaan pasangan, dan timing dialog, bukan dari merendahkan Ibu atau membuat Tika bodoh. Konflik keluarga menjadi B-plot yang menekan atau mengubah hubungan utama, bukan mengambil alih cerita.
 
 ## B. Daftar Karakter
 
@@ -69,12 +69,20 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 
 ### Dinamika Hubungan
 
-- **Tika dan Arga:** sudah sah, yang diuji adalah apakah mereka bisa menjadi satu tim. Mereka ingin satu pagi biasa sebagai suami istri.
+- **Tika dan Arga:** sudah sah dan merupakan pusat A-plot. Mereka perlu terasa sebagai pasangan yang punya chemistry, kebiasaan, candaan pribadi, ketertarikan, dan cara bekerja sama. Rahasia bahwa mereka sudah menikah sementara keluarga mengira mereka baru akan bertunangan harus menghasilkan situasi komedi dan romantis secara rutin. Mereka ingin satu pagi biasa sebagai suami istri.
 - **Tika dan Ibu:** teman serumah yang akrab, dengan satu topik terlarang. Ritual mereka: maskeran sambil mengomentari video pernikahan orang.
 - **Tika dan Ayah:** sedang mengejar waktu yang hilang. Rahasia membuat Ayah merasa istimewa.
 - **Arga dan Bu Wati:** saling melindungi, tetapi tidak pernah terbuka soal uang.
 
 ## C. Alur 3 Babak
+
+### Prinsip utama: A-plot dan B-plot
+
+**A-plot: Tika dan Arga sebagai pasangan yang sudah menikah diam-diam.** Inilah pusat novel dan sumber utama komedi romantis. Mereka harus menyiapkan acara lamaran seolah-olah belum menikah, menjaga rahasia dari keluarga, dan menghadapi situasi ketika perilaku mereka sebagai suami istri hampir bertabrakan dengan peran sebagai pasangan yang baru akan menikah.
+
+**B-plot: konflik keluarga Tika dan Arga.** Operasi Ayah, hubungan Tika dengan Ibu dan Ayah, serta masalah keuangan keluarga Arga tetap penting karena memberi tekanan dan konsekuensi pada A-plot. Namun, konflik keluarga tidak boleh mengambil alih beberapa bab berturut-turut atau mengubah novel menjadi drama keluarga. Setiap adegan B-plot harus punya dampak pada pilihan Tika, hubungan Tika-Arga, atau persiapan lamaran.
+
+**Ukuran praktis:** dalam rangkaian bab normal, hubungan Tika-Arga dan persoalan pernikahan rahasia harus tetap hadir sebagai penggerak adegan. Bab yang sengaja berfokus pada keadaan darurat keluarga boleh lebih serius, tetapi harus kembali menghubungkan cerita ke pasangan dan persoalan lamaran secepat mungkin. Jangan membuat beberapa bab berurutan hanya berisi kabar, penantian, dan refleksi keluarga.
 
 ### Babak 1: Setup & Pemicu
 
@@ -83,13 +91,18 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 - Tika dan Arga sepakat mengaku dalam 60 hari, setelah Ayah pulih.
 - Ibu menyewa kantor Tika untuk acara lamaran.
 - Titik balik pertama: Mbak Vero menjual paket "Planner kami merancang lamarannya sendiri", termasuk siaran langsung. Tika setuju demi jabatan kepala tim. Kebohongan kini punya kontrak, penonton, dan tanggal.
+- Bab 1–5 yang sudah tayang menjadi setup tetap. Jangan menarik atau mengubahnya untuk menambal masalah bab setelahnya.
 
 ### Babak 2: Komplikasi & Titik Terendah
 
-- Tiga versi berjalan bersamaan. Ibu: Ayah tidak usah datang. Keluarga Arga: Ayah masih pemulihan tetapi sudah merestui. Ayah: ini cuma makan keluarga.
-- Uang Ibu, persiapan keluarga Arga, dan jumlah orang yang terlibat terus bertambah.
-- Satu pagi bersama selalu gagal karena telepon Ibu, jam malam, atau *fitting*.
-- Catatan kebohongan Arga yang awalnya membantu mulai membuat Tika merasa pernikahannya seperti berkas kantor.
+A-plot harus bergerak melalui kejadian nyata, bukan hanya daftar persiapan:
+- Tika dan Arga membagi tugas lamaran, menyusun cerita yang akan mereka sampaikan kepada keluarga, dan berusaha menjaga sikap agar tidak membocorkan bahwa mereka sudah menikah.
+- Persiapan acara mempertemukan kebutuhan dan ekspektasi keluarga yang berbeda. Tiga versi tetap berlaku: Ibu menganggap Ayah tidak perlu hadir; keluarga Arga mengira Ayah sedang pemulihan tetapi sudah merestui; Ayah menganggap acara itu hanya makan keluarga.
+- Kebohongan kecil memaksa Tika dan Arga berimprovisasi. Ketika berdua, mereka tetap punya kebiasaan, candaan pribadi, ketertarikan, dan cara menyelesaikan masalah sebagai pasangan.
+- Satu pagi biasa sebagai suami istri selalu sulit diwujudkan karena tuntutan keluarga, pekerjaan, dan persiapan acara. Jadikan kegagalan itu sumber perkembangan hubungan, bukan pengulangan adegan sarapan.
+- Catatan kebohongan Arga yang awalnya membantu mulai membuat Tika merasa pernikahannya seperti berkas kantor. Konflik ini harus berkembang melalui interaksi mereka, bukan hanya renungan Tika.
+- Masalah uang Bu Wati dan utang lama Arga memberi tekanan pada hubungan mereka, tetapi jangan mengubahnya menjadi alur finansial yang terpisah dari pernikahan dan lamaran.
+- Operasi dan pemulihan Ayah adalah B-plot. Operasi tetap terjadi pada H+7. Adegan rumah sakit dipilih seperlunya dan tidak boleh menghabiskan beberapa bab berturut-turut hanya untuk menunggu kabar atau mengulang kondisi medis.
 - Titik balik kedua: beberapa hari sebelum lamaran, Tika menemukan nota penjualan gelang Ibu yang tanggalnya cocok dengan pembelian sepatu ulang tahunnya yang ke-12. Kartu "dari Ayah" ternyata ditulis Ibu.
 - Ayah mengakui ia memang menghilang. Tika sadar ia menyembunyikan pernikahan dari orang yang dulu melindunginya, tetapi belum berani bicara.
 
@@ -169,7 +182,7 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 
 ### Aturan Prompt Estafet
 
-Setelah satu bab selesai, Prompt Estafet untuk bab berikutnya wajib ditampilkan di chat, bukan disimpan di dalam file naskah.
+Setelah satu bab selesai dan disetujui penulis, Prompt Estafet untuk bab berikutnya dapat ditampilkan di chat jika penulis meminta kelanjutan. Jangan membuat Prompt Estafet sebelum persetujuan.
 
 Isinya selalu berurutan:
 

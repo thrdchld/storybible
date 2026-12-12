@@ -38,7 +38,7 @@ Pertanyaan audit sebelum bab diserahkan:
 4. Apakah situasi rahasia mereka menghasilkan kecanggungan, improvisasi, atau humor yang wajar?
 5. Apakah nada dan ritme bab bervariasi serta sesuai dengan kejadian, tanpa refleksi dan kalimat puitis otomatis?
 
-## Metode penulisan
+## Status revisi naskah\n\n- Bab 1–5: sudah tayang, dipertahankan sebagai kanon.\n- Bab 6–9: versi terdahulu dibuka kembali dan harus diperlakukan sebagai bahan draf, bukan acuan kanon untuk revisi baru.\n- Bab 10: draf lama tidak dipakai sebagai kelanjutan; akan ditulis ulang setelah arah bab sebelumnya disetujui.\n\n## Metode penulisan
 
 Ikuti [Alur Kerja Penulisan Novel](../../docs/WORKFLOW.md).
 

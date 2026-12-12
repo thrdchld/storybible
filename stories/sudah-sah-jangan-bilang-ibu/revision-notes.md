@@ -81,7 +81,7 @@ File ini menjadi tempat mencatat koreksi, larangan pengulangan, dan preferensi r
 - Jangan menulis setiap adegan dengan pola yang sama. Variasikan pembukaan, tempo, panjang dialog, konflik kecil, dan penutup.
 - Hapus kalimat pengisi yang mengumumkan perubahan tanpa kejadian konkret, misalnya sesuatu "mulai bergerak lagi" atau "terasa berbeda", kecuali konteks benar-benar memberi makna spesifik.
 
-## Riwayat penerapan
+### CR-009 — A-plot komedi romantis, B-plot keluarga\n**Status:** Berlaku terus\n\n- A-plot adalah hubungan Tika dan Arga sebagai pasangan yang sudah menikah diam-diam, termasuk usaha mereka menyiapkan lamaran palsu di depan keluarga.\n- B-plot keluarga, termasuk operasi Ayah, tidak boleh mendominasi beberapa bab berturut-turut. Gunakan hanya sejauh memberi tekanan atau konsekuensi pada hubungan utama.\n- Jangan membuat bab rumah sakit berulang dengan pola menunggu, menerima kabar, dan refleksi. Gabungkan atau ringkas kejadian yang fungsinya sama.\n- Setelah adegan keluarga yang serius, kembalikan fokus ke Tika-Arga melalui tindakan atau keputusan konkret, bukan kalimat reflektif abstrak.\n- Bab 1–5 tetap, Bab 6–9 versi lama dibuka kembali, dan Bab 10 versi lama harus ditulis ulang.\n\n## Riwayat penerapan
 
 ### Revisi Bab 6
 **Status:** Diterapkan pada revisi Bab 6
