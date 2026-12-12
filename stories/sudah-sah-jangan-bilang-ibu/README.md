@@ -3,38 +3,53 @@
 **Slug:** `sudah-sah-jangan-bilang-ibu`  
 **Status:** Berjalan  
 **Genre:** MetroPop romantic comedy  
-**Naskah:** Bab 1–8 tersedia; status persetujuan tiap bab mengikuti keputusan penulis di percakapan dan catatan proyek.
+**Naskah:** Bab 1–8 tersedia; status persetujuan tiap bab mengikuti keputusan penulis dan catatan proyek.
 
 ## Dokumen proyek
 
-- [Story Bible](story-bible.md): kanon cerita, karakter, kronologi, struktur, dan protokol khusus.
+- [Story Bible](story-bible.md): premis, karakter, aturan cerita, kronologi dasar, rahasia, dan struktur.
 - [Catatan Revisi Penulis](revision-notes.md): koreksi dan larangan pengulangan yang wajib diperiksa.
-- [Naskah](manuscript/): bab-bab yang sudah ditulis.
+- [Naskah](manuscript/): bab-bab cerita.
 - `planning/`: premis, konsep, karakter, dunia, outline, dan keputusan.
-- `blueprint/`: rancangan adegan/bab sebelum penulisan.
-- `continuity/`: pelacak kronologi, karakter, benda, dan pengetahuan tokoh.
-- `state-updates/`: perubahan keadaan cerita setelah tiap bab.
-- `audits/`: hasil pemeriksaan logika, kesinambungan, dan kualitas.
+- `blueprint/`: rancangan bab sebelum penulisan.
+- `continuity/`: buku besar keadaan cerita yang diperbarui setelah bab disetujui.
+- `state-updates/`: gunakan hanya jika ada pembaruan keadaan yang tidak cukup ditampung dalam buku besar.
+- `audits/`: hasil pemeriksaan penting yang perlu disimpan, bukan setiap komentar kecil.
 - `research/`: bahan riset yang relevan.
 
 ## Metode penulisan
 
-Gunakan metode paket tiga bab dalam [Alur Kerja Penulisan Novel](../../docs/WORKFLOW.md).
+Ikuti [Alur Kerja Penulisan Novel](../../docs/WORKFLOW.md).
 
-Sebelum menulis, susun garis besar tiga bab yang cukup jelas untuk menguji sebab-akibat, motivasi, dan kesinambungan, tetapi tidak mengunci setiap adegan. Setelah garis besar disepakati, tulis paket sebagai satu rangkaian. Lakukan satu pemeriksaan menyeluruh, kumpulkan temuan, lalu revisi secara terarah.
+**Rencana tiga bab, penulisan satu bab.** Buat kerangka tiga bab ke depan untuk menjaga arah dan hubungan sebab-akibat. Kerangka bab kedua dan ketiga bersifat sementara. Rancang rinci hanya bab yang sedang dikerjakan, lalu tulis, audit, revisi, dan minta persetujuan untuk bab itu sebelum melanjutkan.
 
-Pemeriksaan harus membedakan kesalahan nyata, kelemahan yang berdampak, dan preferensi gaya. Dialog keseharian yang membangun kedekatan, karakter, kebiasaan, humor, atau suasana tidak boleh dihapus hanya karena tidak memajukan plot.
+Setiap bab melewati dua fokus pemeriksaan:
+1. **Fakta dan kontinuitas:** logika, waktu, lokasi, komunikasi, pengetahuan tokoh, kanon, dan catatan revisi.
+2. **Kualitas cerita:** kewajaran dialog, suara tokoh, hubungan narasi-dialog, suasana, humor, dan tempo. Pemeriksaan ini mencari masalah yang berdampak, bukan memaksakan perubahan gaya.
 
-AI lain dapat diminta menjadi pembaca kritis independen. Temuannya harus diuji terhadap Story Bible, naskah terdahulu, dan konteks. AI lain bukan pemegang keputusan atau sumber kanon.
+Setiap temuan harus menunjukkan lokasi dan alasan. Bedakan kesalahan nyata, kelemahan berdampak, dan preferensi gaya. Revisi dilakukan secara lokal: tampilkan bagian asli, alasan, dan usulan pengganti. Maksimal dua putaran revisi terarah sebelum keputusan penulis.
 
-Metode ini akan diuji pada paket berikutnya dan dievaluasi berdasarkan ketepatan temuan, jumlah putaran revisi, kesinambungan, kualitas naskah, serta efisiensi proses. Penulis tetap menjadi pengambil keputusan akhir.
+AI kedua bersifat opsional, dipakai untuk masalah tertentu atau ketika penulis meminta. Temuannya harus punya bukti dan selalu diverifikasi terhadap Story Bible serta naskah. AI lain bukan pemegang kanon.
+
+## Buku besar kontinuitas
+
+Buku besar di `continuity/` menjadi catatan ringkas keadaan cerita setelah bab disetujui. Catat hanya perubahan yang diperlukan untuk bab berikutnya: waktu, lokasi, tokoh yang hadir, peristiwa, pengetahuan tokoh, janji, benda, konflik, dan petunjuk yang belum selesai.
+
+Jangan menggandakan seluruh Story Bible. Story Bible menyimpan fakta dasar, aturan, karakter, dan rahasia jangka panjang; buku besar mencatat perkembangan cerita dari bab ke bab. Draf yang belum disetujui tidak boleh dicatat sebagai kanon.
+
+Setiap lima bab yang disetujui, lakukan audit alur yang lebih luas. Audit ini memeriksa perkembangan konflik, relasi, janji cerita, petunjuk, rahasia, pengulangan, dan arah menuju akhir.
 
 ## Protokol sebelum menulis atau merevisi
 
-1. Baca [Story Bible](story-bible.md).
-2. Baca [Catatan Revisi Penulis](revision-notes.md).
-3. Baca bab terdahulu yang relevan, minimal bab terakhir dan bab dengan adegan/relasi serupa.
-4. Gunakan Prompt Estafet terbaru yang diberikan penulis di chat.
-5. Periksa pengulangan, kronologi, batas pengetahuan tokoh, dan hubungan sebab-akibat.
+1. Baca [Story Bible](story-bible.md), [Catatan Revisi Penulis](revision-notes.md), buku besar kontinuitas, dan Prompt Estafet terbaru.
+2. Baca bab terakhir serta bab terdahulu yang relevan dengan adegan, tokoh, relasi, lokasi, benda, atau konflik yang akan digunakan.
+3. Periksa kronologi, urutan tindakan, komunikasi, batas pengetahuan tokoh, pengulangan, dan hubungan sebab-akibat.
+4. Jika ada fakta yang belum jelas dan dapat mengubah arah cerita, tanyakan satu hal paling penting kepada penulis sebelum menulis.
 
-File naskah hanya berisi cerita. Prompt Estafet berikutnya disampaikan di chat, bukan ditempel ke file bab.
+## Persetujuan dan Prompt Estafet
+
+- Bab yang belum disetujui tetap berstatus DRAFT dan tidak boleh dianggap sebagai kanon.
+- Setelah bab disetujui, perbarui buku besar kontinuitas hanya dengan perubahan yang benar-benar terjadi.
+- Jangan menulis bab berikutnya atau membuat Prompt Estafet baru sebelum penulis menyatakan bab saat ini sudah sesuai dan meminta kelanjutan.
+- Prompt Estafet disampaikan di chat, bukan disimpan dalam file naskah.
+- File bab hanya berisi cerita.
